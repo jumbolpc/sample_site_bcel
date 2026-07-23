@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./Container-AhdTJaHc.js";var n={badge:`_badge_89fg6_1`,success:`_success_89fg6_10`,warning:`_warning_89fg6_15`,error:`_error_89fg6_15`,info:`_info_89fg6_31`,neutral:`_neutral_89fg6_36`},r=t();function i({tone:t=`neutral`,children:i}){return(0,r.jsx)(`span`,{className:e(n.badge,n[t]),children:i})}export{i as t};

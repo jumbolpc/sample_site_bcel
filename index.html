@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="lo">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/sample_site_bcel/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <script type="text/javascript">
+      // Single Page Apps for GitHub Pages, MIT License
+      // https://github.com/rafgraph/spa-github-pages
+      (function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&');
+            })
+            .join('?');
+          window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+        }
+      })(window.location);
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Loaded async (preload + swap the stylesheet's own media on load) rather than a plain
+         <link rel="stylesheet">, which stays render-blocking even outside a CSS @import — this
+         moves ~900ms off FCP/LCP. font-display=swap in the URL means text still renders
+         immediately in the --font-lao fallback and swaps to Phetsarath once it arrives. -->
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Phetsarath:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Phetsarath:wght@400;700&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Phetsarath:wght@400;700&display=swap" />
+    </noscript>
+    <title>Modern BCEL</title>
+    <script type="module" crossorigin src="/sample_site_bcel/assets/index-BDA9WK8f.js"></script>
+    <link rel="modulepreload" crossorigin href="/sample_site_bcel/assets/Container-AhdTJaHc.js">
+    <link rel="stylesheet" crossorigin href="/sample_site_bcel/assets/Container-3E_1wnfg.css">
+    <link rel="stylesheet" crossorigin href="/sample_site_bcel/assets/index-C4vyO9D6.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

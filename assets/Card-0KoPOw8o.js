@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./Container-AhdTJaHc.js";var n={card:`_card_j3xy3_1`},r=t();function i({children:t,padding:i=`var(--space-6)`,as:a=`div`,className:o,...s}){return(0,r.jsx)(a,{className:e(n.card,o),style:{padding:i},...s,children:t})}export{i as t};
