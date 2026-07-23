@@ -1,0 +1,313 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "services": "服务",
+    "investment": "投资",
+    "contact": "联系我们"
+  },
+  "header": {
+    "cta": "BCEL One",
+    "languageSwitcherLabel": "切换语言",
+    "themeToggleLabel": "切换深色模式",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "homeLinkLabel": "Modern BCEL 首页",
+    "mainNavLabel": "主菜单",
+    "mobileNavLabel": "主菜单(移动版)"
+  },
+  "footer": {
+    "tagline": "Modern BCEL — 老挝外贸银行(BCEL)。为每个人提供值得信赖的银行服务。",
+    "columns": {
+      "about": {
+        "heading": "关于",
+        "aboutUs": "关于我们",
+        "investment": "投资",
+        "careers": "加入我们"
+      },
+      "services": {
+        "heading": "服务",
+        "personal": "个人业务",
+        "business": "企业业务",
+        "digital": "数字银行"
+      },
+      "contact": {
+        "heading": "联系方式",
+        "contactUs": "联系我们",
+        "branchFinder": "查找网点/ATM",
+        "callCenter": "客服中心"
+      }
+    },
+    "socialWebsite": "官方网站",
+    "socialEmail": "电子邮件",
+    "socialPhone": "致电",
+    "disclaimer": "⚠ 这是一个用于演示的原型网站,并非BCEL官方网站。所有信息、利率及数字均为虚构,仅供设计参考。",
+    "copyright": "Modern BCEL。保留所有权利。",
+    "designedBy": "基于 BCEL 设计系统构建"
+  },
+  "common": {
+    "close": "关闭",
+    "remove": "移除",
+    "skipToContent": "跳转到主要内容"
+  },
+  "home": {
+    "hero": {
+      "title": "值得信赖的银行,伴您财务旅程的每一步",
+      "subtitle": "BCEL为老挝每一位客户提供现代、安全、便捷的银行服务。",
+      "ctaPrimary": "立即开户",
+      "ctaSecondary": "了解服务"
+    },
+    "products": {
+      "heading": "热门产品",
+      "subheading": "为您的每一项需求量身打造的银行服务。",
+      "viewMore": "了解更多"
+    },
+    "rates": {
+      "heading": "汇率与利率",
+      "fxTab": "汇率",
+      "depositTab": "存款利率",
+      "fxCurrency": "货币",
+      "fxBuy": "买入",
+      "fxSell": "卖出",
+      "depositTerm": "期限",
+      "depositRateLak": "利率(基普)",
+      "depositRateUsd": "利率(美元)",
+      "updatedAt": "最近更新",
+      "disclaimer": "示例数据仅供演示——并非真实利率。",
+      "months": "个月"
+    },
+    "stats": {
+      "heading": "数字看BCEL",
+      "yearsExperience": "年经验",
+      "branches": "全国网点",
+      "atms": "自动取款机",
+      "bcelOneUsers": "BCEL One用户"
+    },
+    "news": {
+      "heading": "新闻与优惠",
+      "viewAll": "查看全部新闻"
+    },
+    "branchFinder": {
+      "heading": "查找网点与ATM",
+      "searchPlaceholder": "按名称或地址搜索...",
+      "provinceLabel": "省份",
+      "allProvinces": "全部省份",
+      "viewAll": "查看全部网点",
+      "noResults": "未找到结果",
+      "typeBranch": "网点",
+      "typeAtm": "ATM",
+      "typeLabel": "类型",
+      "allTypes": "全部",
+      "foundPrefix": "找到",
+      "foundUnit": "个网点"
+    },
+    "closingCta": {
+      "heading": "准备好与BCEL一起开始了吗?",
+      "subtitle": "立即开户或联系我们的团队。",
+      "button": "联系我们"
+    }
+  },
+  "pages": {
+    "home": {
+      "title": "首页"
+    },
+    "about": {
+      "title": "关于我们"
+    },
+    "services": {
+      "title": "产品与服务"
+    },
+    "investment": {
+      "title": "投资"
+    },
+    "contact": {
+      "title": "联系我们"
+    },
+    "notFound": {
+      "title": "404",
+      "message": "找不到您要访问的页面",
+      "backHome": "返回首页"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "关于BCEL",
+      "subtitle": "数十年来与老挝经济发展同行的国家银行"
+    },
+    "history": {
+      "heading": "发展历程"
+    },
+    "vision": {
+      "heading": "愿景"
+    },
+    "mission": {
+      "heading": "使命"
+    },
+    "values": {
+      "heading": "核心价值观"
+    },
+    "executives": {
+      "heading": "管理团队"
+    },
+    "awards": {
+      "heading": "荣誉与认证"
+    },
+    "csr": {
+      "heading": "企业社会责任"
+    }
+  },
+  "services": {
+    "hero": {
+      "title": "产品与服务",
+      "subtitle": "面向个人、企业、数字用户及跨境贸易的全方位银行服务"
+    },
+    "categories": {
+      "personal": "个人",
+      "business": "企业",
+      "digital": "数字",
+      "international": "国际"
+    },
+    "detailsButton": "查看详情",
+    "highlightsHeading": "亮点",
+    "loanCalculator": {
+      "heading": "贷款计算器",
+      "subheading": "预估个人贷款的每月还款额",
+      "amountLabel": "贷款金额(基普)",
+      "termLabel": "期限(月)",
+      "rateLabel": "年利率(%)",
+      "monthlyPayment": "月供",
+      "totalInterest": "利息总额",
+      "totalPayment": "还款总额",
+      "scheduleHeading": "还款计划表(前12期)",
+      "month": "期数",
+      "payment": "月供",
+      "principal": "本金",
+      "interest": "利息",
+      "balance": "剩余本金",
+      "disclaimer": "此结果仅为初步估算,仅供参考,并非实际贷款要约。"
+    },
+    "fees": {
+      "heading": "费用对比表",
+      "nameCol": "项目",
+      "amountCol": "费用",
+      "disclaimer": "示例数据仅供演示——并非真实费用。"
+    },
+    "allServicesHeading": "全部服务"
+  },
+  "investment": {
+    "hero": {
+      "title": "投资",
+      "subtitle": "面向客户的投资产品与股东关系信息"
+    },
+    "tabs": {
+      "products": "投资产品",
+      "ir": "投资者关系"
+    },
+    "products": {
+      "heading": "投资产品"
+    },
+    "depositCalculator": {
+      "heading": "存款利息计算器",
+      "subheading": "预估定期存款可获得的利息",
+      "amountLabel": "存款金额(基普)",
+      "termLabel": "期限(月)",
+      "rateLabel": "年利率(%)",
+      "compoundingLabel": "计息方式",
+      "simple": "单利",
+      "compound": "复利",
+      "interestEarned": "所得利息",
+      "maturityAmount": "到期金额",
+      "disclaimer": "此结果仅为初步估算,仅供参考,并非保证利率。"
+    },
+    "depositRates": {
+      "heading": "各期限存款利率"
+    },
+    "stock": {
+      "heading": "股票信息",
+      "price": "收盘价",
+      "change": "涨跌幅",
+      "marketCap": "市值",
+      "asOf": "数据截至",
+      "disclaimer": "示例股票数据仅供演示——并非真实股价。",
+      "unitBillion": "十亿基普"
+    },
+    "financials": {
+      "heading": "经营业绩",
+      "totalAssets": "总资产",
+      "netProfit": "净利润",
+      "roe": "净资产收益率(ROE)",
+      "npl": "不良贷款率(NPL)",
+      "year": "年度",
+      "disclaimer": "示例财务数据仅供演示——并非真实数据。",
+      "unitBillion": "十亿基普"
+    },
+    "shareholders": {
+      "heading": "股权结构",
+      "disclaimer": "示例数据仅供演示——并非真实股权结构。"
+    },
+    "reports": {
+      "heading": "报告与公告",
+      "download": "下载",
+      "types": {
+        "annual": "年度报告",
+        "financial": "财务报表",
+        "announcement": "公告"
+      }
+    },
+    "calendar": {
+      "heading": "投资者日历"
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "联系我们",
+      "subtitle": "我们随时倾听并为您提供帮助"
+    },
+    "form": {
+      "heading": "给我们留言",
+      "nameLabel": "姓名",
+      "emailLabel": "电子邮件",
+      "phoneLabel": "电话",
+      "subjectLabel": "主题",
+      "subjectOptions": {
+        "general": "一般咨询",
+        "product": "产品咨询",
+        "complaint": "投诉",
+        "partnership": "业务合作"
+      },
+      "messageLabel": "留言内容",
+      "consentLabel": "我同意《使用条款》与《隐私政策》",
+      "submitButton": "发送留言",
+      "submitting": "发送中...",
+      "successMessage": "留言发送成功,我们会尽快与您联系",
+      "demoNotice": "⚠ 这是一个演示表单——您填写的信息不会被发送到任何地方",
+      "errors": {
+        "required": "请填写此项",
+        "email": "电子邮件格式不正确",
+        "phone": "电话号码需为8-12位数字",
+        "messageMin": "留言内容至少需10个字符",
+        "consent": "请同意条款"
+      }
+    },
+    "info": {
+      "heading": "联系方式",
+      "addressLabel": "总部地址",
+      "address": "澜沧大道,哈萨迪村,占塔布里县,万象首都,老挝人民民主共和国",
+      "phoneLabel": "电话",
+      "phone": "021 213 200",
+      "emailLabel": "电子邮件",
+      "email": "info@bcel.demo.la",
+      "hoursLabel": "营业时间",
+      "hours": "周一至周五:08:00–16:00(公共假期休息)",
+      "callCenterLabel": "客服中心",
+      "callCenter": "1499(免费,24小时)",
+      "socialLabel": "关注我们"
+    },
+    "faq": {
+      "heading": "常见问题"
+    },
+    "branchFinder": {
+      "heading": "查找网点与ATM"
+    }
+  }
+}

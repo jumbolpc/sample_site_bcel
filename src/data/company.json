@@ -1,0 +1,69 @@
+{
+  "stats": {
+    "yearsExperience": 30,
+    "branches": 128,
+    "atms": 450,
+    "bcelOneUsers": 1200000
+  },
+  "vision": {
+    "lo": "ເປັນທະນາຄານແຫ່ງຊາດຊັ້ນນຳ ທີ່ຄົນລາວທຸກຄົນໄວ້ວາງໃຈ ໃນການສ້າງອະນາຄົດທາງການເງິນ",
+    "en": "To be the leading national bank that every Lao citizen trusts to build their financial future.",
+    "zh": "成为每一位老挝公民都信赖的国家领先银行,共创金融未来。"
+  },
+  "mission": {
+    "lo": "ໃຫ້ບໍລິການທະນາຄານທີ່ທັນສະໄໝ, ເຂົ້າເຖິງໄດ້ງ່າຍ ແລະ ປອດໄພ ເພື່ອສະໜັບສະໜູນການພັດທະນາເສດຖະກິດ-ສັງຄົມຂອງ ສປປ ລາວ",
+    "en": "To provide modern, accessible, and secure banking services that support the socio-economic development of Laos.",
+    "zh": "提供现代、便捷、安全的银行服务,助力老挝社会经济发展。"
+  },
+  "values": [
+    {
+      "title": { "lo": "ໜ້າເຊື່ອຖື", "en": "Trustworthy", "zh": "值得信赖" },
+      "desc": {
+        "lo": "ຮັກສາຄຳໝັ້ນສັນຍາ ແລະ ຄວາມໂປ່ງໃສໃນທຸກທຸລະກຳ",
+        "en": "Keeping every promise with transparency in every transaction.",
+        "zh": "在每一笔交易中信守承诺、保持透明。"
+      }
+    },
+    {
+      "title": { "lo": "ທັນສະໄໝ", "en": "Progressive", "zh": "锐意进取" },
+      "desc": {
+        "lo": "ນຳໃຊ້ເຕັກໂນໂລຊີເພື່ອບໍລິການທີ່ໄວ ແລະ ງ່າຍຂຶ້ນ",
+        "en": "Embracing technology to make banking faster and simpler.",
+        "zh": "运用科技让银行服务更快捷、更简单。"
+      }
+    },
+    {
+      "title": { "lo": "ໃສ່ໃຈລູກຄ້າ", "en": "Customer-Centric", "zh": "以客为本" },
+      "desc": {
+        "lo": "ອອກແບບບໍລິການໂດຍຄຳນຶງເຖິງຄວາມຕ້ອງການຂອງລູກຄ້າເປັນສຳຄັນ",
+        "en": "Designing every service around what customers actually need.",
+        "zh": "以客户真实需求为核心设计每一项服务。"
+      }
+    }
+  ],
+  "history": [
+    { "year": 1975, "event": { "lo": "ກໍ່ຕັ້ງທະນາຄານການຄ້າຕ່າງປະເທດລາວ", "en": "Banque Pour Le Commerce Exterieur Lao is founded", "zh": "老挝外贸银行成立" } },
+    { "year": 1995, "event": { "lo": "ຂະຫຍາຍເຄືອຂ່າຍສາຂາໄປທົ່ວປະເທດ", "en": "Branch network expands nationwide", "zh": "分支网络扩展至全国" } },
+    { "year": 2011, "event": { "lo": "ຈົດທະບຽນເຂົ້າຕະຫຼາດຫຼັກຊັບລາວ (LSX)", "en": "Lists on the Lao Securities Exchange (LSX)", "zh": "在老挝证券交易所(LSX)上市" } },
+    { "year": 2019, "event": { "lo": "ເປີດຕົວແອັບທະນາຄານມືຖື BCEL One", "en": "Launches the BCEL One mobile banking app", "zh": "推出BCEL One手机银行应用" } },
+    { "year": 2024, "event": { "lo": "ຜູ້ໃຊ້ BCEL One ທະລຸ 1 ລ້ານຄົນ", "en": "BCEL One surpasses 1 million users", "zh": "BCEL One用户突破100万" } },
+    { "year": 2026, "event": { "lo": "ໄດ້ຮັບລາງວັນທະນາຄານດີເດັ່ນດ້ານດິຈິຕອລ", "en": "Recognized with the Best Digital Bank award", "zh": "荣获最佳数字银行奖" } }
+  ],
+  "executives": [
+    { "name": "Somsavath Vongxay", "title": { "lo": "ຜູ້ອຳນວຍການໃຫຍ່", "en": "Chief Executive Officer", "zh": "首席执行官" } },
+    { "name": "Khamla Inthavong", "title": { "lo": "ຮອງຜູ້ອຳນວຍການໃຫຍ່ ດ້ານການເງິນ", "en": "Deputy CEO, Finance", "zh": "副总裁(财务)" } },
+    { "name": "Vanhnalat Sengphachanh", "title": { "lo": "ຮອງຜູ້ອຳນວຍການໃຫຍ່ ດ້ານດິຈິຕອລ", "en": "Deputy CEO, Digital Banking", "zh": "副总裁(数字银行)" } },
+    { "name": "Bounmy Phanthavong", "title": { "lo": "ຫົວໜ້າຝ່າຍຄຸ້ມຄອງຄວາມສ່ຽງ", "en": "Chief Risk Officer", "zh": "首席风险官" } }
+  ],
+  "awards": [
+    { "year": 2026, "title": { "lo": "ທະນາຄານດີເດັ່ນດ້ານດິຈິຕອລ", "en": "Best Digital Bank", "zh": "最佳数字银行" } },
+    { "year": 2025, "title": { "lo": "ທະນາຄານທີ່ໜ້າເຊື່ອຖືທີ່ສຸດ ໃນ ສປປ ລາວ", "en": "Most Trusted Bank in Laos", "zh": "老挝最受信赖银行" } },
+    { "year": 2024, "title": { "lo": "ຜະລິດຕະພັນການເງິນດີເດັ່ນ — BCEL One", "en": "Best Financial Product — BCEL One", "zh": "最佳金融产品——BCEL One" } },
+    { "year": 2023, "title": { "lo": "ອົງກອນດີເດັ່ນດ້ານຄວາມຮັບຜິດຊອບຕໍ່ສັງຄົມ", "en": "Excellence in Corporate Social Responsibility", "zh": "企业社会责任卓越奖" } }
+  ],
+  "csr": {
+    "lo": "BCEL ຮ່ວມສະໜັບສະໜູນການສຶກສາ, ສາທາລະນະສຸກ ແລະ ການພັດທະນາຊຸມຊົນ ໂດຍຜ່ານທຶນການສຶກສາ, ການບໍລິຈາກອຸປະກອນການແພດ ແລະ ໂຄງການປູກຈິດສຳນຶກທາງການເງິນໃຫ້ຊາວໜຸ່ມທົ່ວປະເທດ.",
+    "en": "BCEL supports education, healthcare, and community development through scholarships, medical equipment donations, and financial literacy programs for young people nationwide.",
+    "zh": "BCEL通过奖学金、医疗设备捐赠及面向全国青年的金融知识普及项目,支持教育、医疗与社区发展。"
+  }
+}

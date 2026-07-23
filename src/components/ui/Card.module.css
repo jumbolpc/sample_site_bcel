@@ -1,0 +1,7 @@
+.card {
+  background: var(--surface-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  border: var(--border-width-hairline) solid var(--border-default);
+  font-family: var(--font-en);
+}

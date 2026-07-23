@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "date": "2026-07-15",
+    "tag": { "lo": "ໂປຣໂມຊັນ", "en": "Promotion", "zh": "促销活动" },
+    "title": {
+      "lo": "ເປີດບັນຊີໃໝ່ຜ່ານ BCEL One ຮັບຂອງຂວັນທັນທີ",
+      "en": "Open a New Account via BCEL One and Get an Instant Gift",
+      "zh": "通过BCEL One开户即享好礼"
+    },
+    "excerpt": {
+      "lo": "ຕັ້ງແຕ່ວັນນີ້ຫາວັນທີ 31 ສິງຫາ 2026, ຜູ້ເປີດບັນຊີໃໝ່ຜ່ານແອັບ BCEL One ຮັບເງິນເຂົ້າບັນຊີທັນທີ 50,000 ກີບ",
+      "en": "From now until August 31, 2026, new accounts opened via the BCEL One app receive an instant 50,000 LAK credit.",
+      "zh": "即日起至2026年8月31日,通过BCEL One应用开立新账户即可获得5万基普即时入账。"
+    }
+  },
+  {
+    "id": 2,
+    "date": "2026-06-28",
+    "tag": { "lo": "ຜະລິດຕະພັນໃໝ່", "en": "New Product", "zh": "新产品" },
+    "title": {
+      "lo": "BCEL ເປີດຕົວກອງທຶນລວມ ສຳລັບນັກລົງທຶນລາຍຍ່ອຍ",
+      "en": "BCEL Launches Mutual Fund for Retail Investors",
+      "zh": "BCEL推出面向个人投资者的共同基金"
+    },
+    "excerpt": {
+      "lo": "ກອງທຶນລວມໃໝ່ຊ່ວຍໃຫ້ນັກລົງທຶນລາຍຍ່ອຍເຂົ້າເຖິງການລົງທຶນທີ່ກະຈາຍຄວາມສ່ຽງ ໂດຍມີຜູ້ຈັດການກອງທຶນມືອາຊີບ",
+      "en": "The new fund gives retail investors access to diversified investing, managed by professional fund managers.",
+      "zh": "新基金让个人投资者通过专业基金经理实现分散投资。"
+    }
+  },
+  {
+    "id": 3,
+    "date": "2026-06-10",
+    "tag": { "lo": "ຂ່າວອົງກອນ", "en": "Corporate News", "zh": "企业新闻" },
+    "title": {
+      "lo": "BCEL ຮັບລາງວັນ ທະນາຄານດີເດັ່ນດ້ານດິຈິຕອລ ປະຈຳປີ 2026",
+      "en": "BCEL Receives 2026 Best Digital Bank Award",
+      "zh": "BCEL荣获2026年度最佳数字银行奖"
+    },
+    "excerpt": {
+      "lo": "ລາງວັນນີ້ຢືນຢັນຄວາມສຳເລັດຂອງ BCEL ໃນການພັດທະນາບໍລິການທະນາຄານດິຈິຕອລເພື່ອລູກຄ້າທົ່ວປະເທດ",
+      "en": "The award recognizes BCEL's progress in building digital banking services for customers nationwide.",
+      "zh": "该奖项肯定了BCEL在全国范围内发展数字银行服务方面取得的成就。"
+    }
+  },
+  {
+    "id": 4,
+    "date": "2026-05-22",
+    "tag": { "lo": "ແຈ້ງການ", "en": "Notice", "zh": "通知" },
+    "title": {
+      "lo": "ປັບປຸງລະບົບ BCEL One ຄືນວັນທີ 25 ພຶດສະພາ",
+      "en": "BCEL One System Maintenance on the Night of May 25",
+      "zh": "BCEL One系统将于5月25日夜间维护"
+    },
+    "excerpt": {
+      "lo": "ລະບົບ BCEL One ຈະປິດປັບປຸງຊົ່ວຄາວ ເວລາ 23:00-02:00 ເພື່ອຍົກລະດັບຄວາມປອດໄພ",
+      "en": "BCEL One will be temporarily offline from 11:00 PM to 2:00 AM for a security upgrade.",
+      "zh": "BCEL One将于23:00至次日2:00暂时停机以升级安全系统。"
+    }
+  }
+]

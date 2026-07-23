@@ -1,0 +1,13 @@
+/* Phetsarath OT (the exact requested font) is not distributed on any webfont CDN — substituted
+   with Google Fonts "Phetsarath", the closest available match for Lao script. Flagged in readme.md.
+   Loaded via a <link> in index.html, not @import here — @import is render-blocking (measured
+   ~926ms in Lighthouse) because the browser can't discover it until this CSS file itself has
+   already been fetched and parsed; a <link rel="stylesheet"> in <head> is preload-scanner-visible
+   and fetches in parallel from the very first byte of HTML. */
+:root{--font-lao:'Phetsarath',sans-serif;--font-en:'Times New Roman',Times,Georgia,serif}
+
+/* --font-zh — NOT part of the original DS (it only ships Lao + English fonts).
+   The variable is defined here for free, but the actual Google Fonts request for
+   Noto Serif SC is injected by LanguageProvider only once the user picks 中文,
+   so English/Lao visitors never pay for it. */
+:root{--font-zh:'Noto Serif SC',serif}

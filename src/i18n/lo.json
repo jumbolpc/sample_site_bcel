@@ -1,0 +1,313 @@
+{
+  "nav": {
+    "home": "ໜ້າຫຼັກ",
+    "about": "ກ່ຽວກັບພວກເຮົາ",
+    "services": "ບໍລິການ",
+    "investment": "ການລົງທຶນ",
+    "contact": "ຕິດຕໍ່"
+  },
+  "header": {
+    "cta": "BCEL One",
+    "languageSwitcherLabel": "ປ່ຽນພາສາ",
+    "themeToggleLabel": "ສະຫຼັບໂໝດມືດ",
+    "openMenu": "ເປີດເມນູ",
+    "closeMenu": "ປິດເມນູ",
+    "homeLinkLabel": "Modern BCEL ໜ້າຫຼັກ",
+    "mainNavLabel": "ເມນູຫຼັກ",
+    "mobileNavLabel": "ເມນູຫຼັກ (ມືຖື)"
+  },
+  "footer": {
+    "tagline": "Modern BCEL — ທະນາຄານການຄ້າຕ່າງປະເທດລາວ ມະຫາຊົນ. ບໍລິການທະນາຄານທີ່ໜ້າເຊື່ອຖື ເພື່ອທຸກຄົນ.",
+    "columns": {
+      "about": {
+        "heading": "ກ່ຽວກັບ",
+        "aboutUs": "ກ່ຽວກັບພວກເຮົາ",
+        "investment": "ການລົງທຶນ",
+        "careers": "ຮ່ວມງານກັບພວກເຮົາ"
+      },
+      "services": {
+        "heading": "ບໍລິການ",
+        "personal": "ບໍລິການບຸກຄົນ",
+        "business": "ບໍລິການທຸລະກິດ",
+        "digital": "ບໍລິການດິຈິຕອລ"
+      },
+      "contact": {
+        "heading": "ຊ່ອງທາງຕິດຕໍ່",
+        "contactUs": "ຕິດຕໍ່ພວກເຮົາ",
+        "branchFinder": "ຄົ້ນຫາສາຂາ/ATM",
+        "callCenter": "Call Center"
+      }
+    },
+    "socialWebsite": "ເວັບໄຊທາງການ",
+    "socialEmail": "ອີເມວ",
+    "socialPhone": "ໂທຫາ",
+    "disclaimer": "⚠ ນີ້ແມ່ນເວັບໄຊຕົວຢ່າງ (prototype/demo) ສ້າງຂຶ້ນເພື່ອສາທິດ — ບໍ່ແມ່ນເວັບໄຊທາງການຂອງ BCEL. ຂໍ້ມູນ, ອັດຕາ, ແລະ ຕົວເລກທັງໝົດເປັນຂໍ້ມູນສົມມຸດເພື່ອການອອກແບບເທົ່ານັ້ນ.",
+    "copyright": "Modern BCEL. ສະຫງວນລິຂະສິດທຸກຢ່າງ.",
+    "designedBy": "ອອກແບບຕາມ BCEL Design System"
+  },
+  "common": {
+    "close": "ປິດ",
+    "remove": "ລຶບອອກ",
+    "skipToContent": "ຂ້າມໄປເນື້ອຫາຫຼັກ"
+  },
+  "home": {
+    "hero": {
+      "title": "ທະນາຄານທີ່ໜ້າເຊື່ອຖື ເພື່ອທຸກໆການເດີນທາງທາງການເງິນຂອງທ່ານ",
+      "subtitle": "BCEL ໃຫ້ບໍລິການທະນາຄານທີ່ທັນສະໄໝ ປອດໄພ ແລະ ເຂົ້າເຖິງໄດ້ງ່າຍ ສຳລັບທຸກຄົນໃນ ສປປ ລາວ",
+      "ctaPrimary": "ເປີດບັນຊີດຽວນີ້",
+      "ctaSecondary": "ເບິ່ງບໍລິການ"
+    },
+    "products": {
+      "heading": "ຜະລິດຕະພັນເດັ່ນ",
+      "subheading": "ບໍລິການທະນາຄານທີ່ອອກແບບມາເພື່ອທຸກຄວາມຕ້ອງການຂອງທ່ານ",
+      "viewMore": "ເບິ່ງລາຍລະອຽດ"
+    },
+    "rates": {
+      "heading": "ອັດຕາແລກປ່ຽນ ແລະ ອັດຕາດອກເບ້ຍ",
+      "fxTab": "ອັດຕາແລກປ່ຽນ",
+      "depositTab": "ອັດຕາດອກເບ້ຍເງິນຝາກ",
+      "fxCurrency": "ສະກຸນເງິນ",
+      "fxBuy": "ຊື້",
+      "fxSell": "ຂາຍ",
+      "depositTerm": "ໄລຍະ",
+      "depositRateLak": "ອັດຕາ (ກີບ)",
+      "depositRateUsd": "ອັດຕາ (ໂດລາ)",
+      "updatedAt": "ອັບເດດລ່າສຸດ",
+      "disclaimer": "ຂໍ້ມູນຕົວຢ່າງເພື່ອການສາທິດ — ບໍ່ແມ່ນອັດຕາຈິງ",
+      "months": "ເດືອນ"
+    },
+    "stats": {
+      "heading": "BCEL ໃນຕົວເລກ",
+      "yearsExperience": "ປີປະສົບການ",
+      "branches": "ສາຂາທົ່ວປະເທດ",
+      "atms": "ຕູ້ ATM",
+      "bcelOneUsers": "ຜູ້ໃຊ້ BCEL One"
+    },
+    "news": {
+      "heading": "ຂ່າວສານ ແລະ ໂປຣໂມຊັນ",
+      "viewAll": "ເບິ່ງຂ່າວທັງໝົດ"
+    },
+    "branchFinder": {
+      "heading": "ຄົ້ນຫາສາຂາ ແລະ ຕູ້ ATM",
+      "searchPlaceholder": "ຄົ້ນຫາຊື່ ຫຼື ທີ່ຢູ່...",
+      "provinceLabel": "ແຂວງ",
+      "allProvinces": "ທຸກແຂວງ",
+      "viewAll": "ເບິ່ງທັງໝົດ",
+      "noResults": "ບໍ່ພົບຜົນການຄົ້ນຫາ",
+      "typeBranch": "ສາຂາ",
+      "typeAtm": "ຕູ້ ATM",
+      "typeLabel": "ປະເພດ",
+      "allTypes": "ທັງໝົດ",
+      "foundPrefix": "ພົບ",
+      "foundUnit": "ຈຸດ"
+    },
+    "closingCta": {
+      "heading": "ພ້ອມເລີ່ມຕົ້ນກັບ BCEL ແລ້ວບໍ?",
+      "subtitle": "ເປີດບັນຊີ ຫຼື ປຶກສາທີມງານຂອງພວກເຮົາໄດ້ທັນທີ",
+      "button": "ຕິດຕໍ່ພວກເຮົາ"
+    }
+  },
+  "pages": {
+    "home": {
+      "title": "ໜ້າຫຼັກ"
+    },
+    "about": {
+      "title": "ກ່ຽວກັບພວກເຮົາ"
+    },
+    "services": {
+      "title": "ຜະລິດຕະພັນ ແລະ ບໍລິການ"
+    },
+    "investment": {
+      "title": "ການລົງທຶນ"
+    },
+    "contact": {
+      "title": "ຕິດຕໍ່ພວກເຮົາ"
+    },
+    "notFound": {
+      "title": "404",
+      "message": "ບໍ່ພົບໜ້າທີ່ທ່ານຊອກຫາ",
+      "backHome": "ກັບໄປໜ້າຫຼັກ"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "ກ່ຽວກັບ BCEL",
+      "subtitle": "ທະນາຄານແຫ່ງຊາດທີ່ຢືນຄຽງຄູ່ການພັດທະນາເສດຖະກິດລາວມາຫຼາຍທົດສະວັດ"
+    },
+    "history": {
+      "heading": "ປະຫວັດຄວາມເປັນມາ"
+    },
+    "vision": {
+      "heading": "ວິໄສທັດ"
+    },
+    "mission": {
+      "heading": "ພັນທະກິດ"
+    },
+    "values": {
+      "heading": "ຄຸນຄ່າຫຼັກ"
+    },
+    "executives": {
+      "heading": "ໂຄງສ້າງການບໍລິຫານ"
+    },
+    "awards": {
+      "heading": "ລາງວັນ ແລະ ການຮັບຮອງ"
+    },
+    "csr": {
+      "heading": "ຄວາມຮັບຜິດຊອບຕໍ່ສັງຄົມ"
+    }
+  },
+  "services": {
+    "hero": {
+      "title": "ຜະລິດຕະພັນ ແລະ ບໍລິການ",
+      "subtitle": "ບໍລິການທະນາຄານຄົບວົງຈອນ ສຳລັບບຸກຄົນ, ທຸລະກິດ, ດິຈິຕອລ ແລະ ທຸລະກຳຕ່າງປະເທດ"
+    },
+    "categories": {
+      "personal": "ບຸກຄົນ",
+      "business": "ທຸລະກິດ",
+      "digital": "ດິຈິຕອລ",
+      "international": "ຕ່າງປະເທດ"
+    },
+    "detailsButton": "ລາຍລະອຽດ",
+    "highlightsHeading": "ຈຸດເດັ່ນ",
+    "loanCalculator": {
+      "heading": "ຕົວຄິດໄລ່ສິນເຊື່ອ",
+      "subheading": "ປະເມີນຄ່າງວດຕໍ່ເດືອນເບື້ອງຕົ້ນສຳລັບສິນເຊື່ອສ່ວນບຸກຄົນ",
+      "amountLabel": "ຈຳນວນເງິນກູ້ (ກີບ)",
+      "termLabel": "ໄລຍະເວລາ (ເດືອນ)",
+      "rateLabel": "ອັດຕາດອກເບ້ຍຕໍ່ປີ (%)",
+      "monthlyPayment": "ຄ່າງວດຕໍ່ເດືອນ",
+      "totalInterest": "ດອກເບ້ຍລວມ",
+      "totalPayment": "ຍອດຊຳລະລວມ",
+      "scheduleHeading": "ຕາຕະລາງຜ່ອນຊຳລະ (12 ງວດທຳອິດ)",
+      "month": "ງວດ",
+      "payment": "ຄ່າງວດ",
+      "principal": "ຕົ້ນທຶນ",
+      "interest": "ດອກເບ້ຍ",
+      "balance": "ຍອດຄົງເຫຼືອ",
+      "disclaimer": "ຜົນຄິດໄລ່ເບື້ອງຕົ້ນເພື່ອອ້າງອີງເທົ່ານັ້ນ ບໍ່ແມ່ນຂໍ້ສະເໜີສິນເຊື່ອທີ່ແທ້ຈິງ"
+    },
+    "fees": {
+      "heading": "ຕາຕະລາງປຽບທຽບຄ່າທຳນຽມ",
+      "nameCol": "ລາຍການ",
+      "amountCol": "ຄ່າທຳນຽມ",
+      "disclaimer": "ຂໍ້ມູນຕົວຢ່າງເພື່ອການສາທິດ — ບໍ່ແມ່ນຄ່າທຳນຽມຈິງ"
+    },
+    "allServicesHeading": "ບໍລິການທັງໝົດ"
+  },
+  "investment": {
+    "hero": {
+      "title": "ການລົງທຶນ",
+      "subtitle": "ຜະລິດຕະພັນລົງທຶນສຳລັບລູກຄ້າ ແລະ ຂໍ້ມູນສຳລັບນັກລົງທຶນສຳພັນ"
+    },
+    "tabs": {
+      "products": "ຜະລິດຕະພັນລົງທຶນ",
+      "ir": "ນັກລົງທຶນສຳພັນ"
+    },
+    "products": {
+      "heading": "ຜະລິດຕະພັນລົງທຶນ"
+    },
+    "depositCalculator": {
+      "heading": "ຕົວຄິດໄລ່ດອກເບ້ຍເງິນຝາກ",
+      "subheading": "ປະເມີນດອກເບ້ຍທີ່ຈະໄດ້ຮັບເມື່ອຝາກເງິນປະຈຳ",
+      "amountLabel": "ຈຳນວນເງິນຝາກ (ກີບ)",
+      "termLabel": "ໄລຍະເວລາ (ເດືອນ)",
+      "rateLabel": "ອັດຕາດອກເບ້ຍຕໍ່ປີ (%)",
+      "compoundingLabel": "ວິທີຄິດດອກເບ້ຍ",
+      "simple": "ບໍ່ທົບຕົ້ນ",
+      "compound": "ທົບຕົ້ນ",
+      "interestEarned": "ດອກເບ້ຍທີ່ໄດ້ຮັບ",
+      "maturityAmount": "ຍອດເມື່ອຄົບກຳນົດ",
+      "disclaimer": "ຜົນຄິດໄລ່ເບື້ອງຕົ້ນເພື່ອອ້າງອີງເທົ່ານັ້ນ ບໍ່ແມ່ນອັດຕາຮັບປະກັນ"
+    },
+    "depositRates": {
+      "heading": "ອັດຕາດອກເບ້ຍເງິນຝາກຕາມໄລຍະ"
+    },
+    "stock": {
+      "heading": "ຂໍ້ມູນຫຸ້ນ",
+      "price": "ລາຄາປິດ",
+      "change": "ການປ່ຽນແປງ",
+      "marketCap": "ມູນຄ່າຕະຫຼາດ",
+      "asOf": "ຂໍ້ມູນ ນະ ວັນທີ",
+      "disclaimer": "ຂໍ້ມູນຫຸ້ນຕົວຢ່າງເພື່ອການສາທິດ — ບໍ່ແມ່ນລາຄາຫຸ້ນຈິງ",
+      "unitBillion": "ຕື້ກີບ"
+    },
+    "financials": {
+      "heading": "ຜົນປະກອບການ",
+      "totalAssets": "ຊັບສິນລວມ",
+      "netProfit": "ກຳໄລສຸດທິ",
+      "roe": "ອັດຕາຜົນຕອບແທນຕໍ່ທຶນ (ROE)",
+      "npl": "ໜີ້ເສຍ (NPL)",
+      "year": "ປີ",
+      "disclaimer": "ຂໍ້ມູນການເງິນຕົວຢ່າງເພື່ອການສາທິດ — ບໍ່ແມ່ນຂໍ້ມູນຈິງ",
+      "unitBillion": "ຕື້ກີບ"
+    },
+    "shareholders": {
+      "heading": "ໂຄງສ້າງຜູ້ຖືຫຸ້ນ",
+      "disclaimer": "ຂໍ້ມູນຕົວຢ່າງເພື່ອການສາທິດ — ບໍ່ແມ່ນໂຄງສ້າງຜູ້ຖືຫຸ້ນຈິງ"
+    },
+    "reports": {
+      "heading": "ລາຍງານ ແລະ ຂ່າວປະກາດ",
+      "download": "ດາວໂຫຼດ",
+      "types": {
+        "annual": "ລາຍງານປະຈຳປີ",
+        "financial": "ງົບການເງິນ",
+        "announcement": "ແຈ້ງການ"
+      }
+    },
+    "calendar": {
+      "heading": "ປະຕິທິນນັກລົງທຶນ"
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "ຕິດຕໍ່ພວກເຮົາ",
+      "subtitle": "ພວກເຮົາພ້ອມຮັບຟັງ ແລະ ຊ່ວຍເຫຼືອທ່ານທຸກເລື່ອງ"
+    },
+    "form": {
+      "heading": "ສົ່ງຂໍ້ຄວາມຫາພວກເຮົາ",
+      "nameLabel": "ຊື່",
+      "emailLabel": "ອີເມວ",
+      "phoneLabel": "ເບີໂທ",
+      "subjectLabel": "ຫົວຂໍ້",
+      "subjectOptions": {
+        "general": "ສອບຖາມທົ່ວໄປ",
+        "product": "ຜະລິດຕະພັນ",
+        "complaint": "ຮ້ອງທຸກ",
+        "partnership": "ຮ່ວມມືທຸລະກິດ"
+      },
+      "messageLabel": "ຂໍ້ຄວາມ",
+      "consentLabel": "ຂ້ອຍຍອມຮັບເງື່ອນໄຂການນຳໃຊ້ ແລະ ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ",
+      "submitButton": "ສົ່ງຂໍ້ຄວາມ",
+      "submitting": "ກຳລັງສົ່ງ...",
+      "successMessage": "ສົ່ງຂໍ້ຄວາມສຳເລັດແລ້ວ ພວກເຮົາຈະຕິດຕໍ່ກັບຄືນໄວໆນີ້",
+      "demoNotice": "⚠ ນີ້ແມ່ນຟອມສາທິດ — ຂໍ້ມູນທີ່ປ້ອນຈະບໍ່ຖືກສົ່ງອອກໄປໃສທັງໝົດ",
+      "errors": {
+        "required": "ກະລຸນາປ້ອນຂໍ້ມູນນີ້",
+        "email": "ຮູບແບບອີເມວບໍ່ຖືກຕ້ອງ",
+        "phone": "ເບີໂທຕ້ອງມີ 8-12 ຕົວເລກ",
+        "messageMin": "ຂໍ້ຄວາມຕ້ອງມີຢ່າງໜ້ອຍ 10 ຕົວອັກສອນ",
+        "consent": "ກະລຸນາຍອມຮັບເງື່ອນໄຂ"
+      }
+    },
+    "info": {
+      "heading": "ຂໍ້ມູນຕິດຕໍ່",
+      "addressLabel": "ທີ່ຢູ່ສຳນັກງານໃຫຍ່",
+      "address": "ຖະໜົນລ້ານຊ້າງ, ບ້ານຫັດສະດີ, ເມືອງຈັນທະບູລີ, ນະຄອນຫຼວງວຽງຈັນ, ສປປ ລາວ",
+      "phoneLabel": "ໂທ",
+      "phone": "021 213 200",
+      "emailLabel": "ອີເມວ",
+      "email": "info@bcel.demo.la",
+      "hoursLabel": "ເວລາເຮັດການ",
+      "hours": "ຈັນ–ສຸກ: 08:00–16:00 (ປິດວັນພັກລັດຖະການ)",
+      "callCenterLabel": "Call Center",
+      "callCenter": "1499 (ຟຣີ, 24 ຊົ່ວໂມງ)",
+      "socialLabel": "ຕິດຕາມພວກເຮົາ"
+    },
+    "faq": {
+      "heading": "ຄຳຖາມທີ່ພົບເລື້ອຍ"
+    },
+    "branchFinder": {
+      "heading": "ຄົ້ນຫາສາຂາ ແລະ ຕູ້ ATM"
+    }
+  }
+}

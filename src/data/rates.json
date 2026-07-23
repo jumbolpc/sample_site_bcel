@@ -1,0 +1,22 @@
+{
+  "updatedAt": "2026-07-22",
+  "fx": [
+    { "code": "USD", "name": { "lo": "ໂດລາສະຫະລັດ", "en": "US Dollar", "zh": "美元" }, "buy": 20850, "sell": 20950 },
+    { "code": "THB", "name": { "lo": "ບາດໄທ", "en": "Thai Baht", "zh": "泰铢" }, "buy": 590, "sell": 605 },
+    { "code": "EUR", "name": { "lo": "ເອີໂຣ", "en": "Euro", "zh": "欧元" }, "buy": 22600, "sell": 22850 },
+    { "code": "CNY", "name": { "lo": "ຢວນຈີນ", "en": "Chinese Yuan", "zh": "人民币" }, "buy": 2870, "sell": 2920 },
+    { "code": "VND", "name": { "lo": "ດົງຫວຽດນາມ", "en": "Vietnamese Dong", "zh": "越南盾" }, "perUnit": 1000, "buy": 830, "sell": 860 }
+  ],
+  "deposit": [
+    { "termMonths": 3, "rateLak": 3.2, "rateUsd": 1.4 },
+    { "termMonths": 6, "rateLak": 4.0, "rateUsd": 1.8 },
+    { "termMonths": 12, "rateLak": 5.5, "rateUsd": 2.5 },
+    { "termMonths": 24, "rateLak": 6.2, "rateUsd": 2.9 }
+  ],
+  "loan": [
+    { "type": { "lo": "ສິນເຊື່ອຊື້ເຮືອນ", "en": "Home Loan", "zh": "住房贷款" }, "rateFrom": 7.5, "rateTo": 9.5 },
+    { "type": { "lo": "ສິນເຊື່ອຊື້ລົດ", "en": "Auto Loan", "zh": "汽车贷款" }, "rateFrom": 8.0, "rateTo": 10.0 },
+    { "type": { "lo": "ສິນເຊື່ອສ່ວນບຸກຄົນ", "en": "Personal Loan", "zh": "个人贷款" }, "rateFrom": 10.5, "rateTo": 14.0 },
+    { "type": { "lo": "ສິນເຊື່ອທຸລະກິດ SME", "en": "SME Business Loan", "zh": "中小企业贷款" }, "rateFrom": 8.5, "rateTo": 12.0 }
+  ]
+}

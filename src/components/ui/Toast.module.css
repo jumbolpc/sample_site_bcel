@@ -1,0 +1,36 @@
+.toast {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  background: var(--surface-inverse);
+  color: var(--white);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  font-family: var(--font-en);
+  font-size: var(--text-body-sm);
+  max-width: 21.25rem;
+  z-index: var(--z-toast);
+}
+
+.icon {
+  width: var(--icon-lg);
+  height: var(--icon-lg);
+  flex-shrink: 0;
+}
+
+.message {
+  flex: 1;
+}
+
+.close {
+  width: var(--icon-md);
+  height: var(--icon-md);
+  cursor: pointer;
+  opacity: 0.7;
+  flex-shrink: 0;
+}
+
+.close:hover {
+  opacity: 1;
+}

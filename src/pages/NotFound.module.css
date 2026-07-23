@@ -1,0 +1,14 @@
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-4);
+  padding: var(--space-10) 0;
+}
+
+.link {
+  font-family: var(--font-en);
+  font-size: var(--text-body);
+  font-weight: var(--weight-bold);
+  color: var(--text-link);
+}

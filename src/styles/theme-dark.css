@@ -1,0 +1,48 @@
+/* Dark theme — NOT part of the original BCEL Design System (it ships no dark
+   tokens at all). Derived from the existing red/navy/gold/gray scale per
+   docs/spec.md section 5: base hues are untouched, only semantic aliases are
+   remapped under [data-theme="dark"].
+
+   Contrast was measured (WCAG 2.1 relative-luminance formula) against the
+   actual navy-900 page / navy-800 card backgrounds before picking values —
+   see the numbers below. One deliberate deviation from the spec's literal
+   "use red-500 in dark mode" note: red-500 was proposed to *improve*
+   contrast, but measured white-on-red-500 is 4.39:1 (fails AA's 4.5:1),
+   while white-on-red-600 is 5.11:1 (passes). So solid red fills (buttons,
+   badges) keep red-600 in dark mode; red-500 is used only for red *text on
+   the dark background* (links, form errors), where it measures 4.01:1 —
+   better than red-600's 3.45:1, but still short of the 4.5:1 body-text
+   threshold. No shade of red in this palette clears AA when read directly
+   against navy-900 — a real limit of the brand palette, not an oversight. */
+
+[data-theme='dark'] {
+  --surface-page: var(--navy-900);
+  --surface-card: var(--navy-800);
+  --surface-sunken: color-mix(in srgb, var(--navy-900), black 12%);
+  --surface-inverse: color-mix(in srgb, var(--navy-900), black 20%);
+
+  --text-primary: var(--gray-50); /* 16.6:1 on page, 15.3:1 on card — PASS AA */
+  --text-secondary: var(--gray-300); /* 10.7:1 on page, 9.8:1 on card — PASS AA */
+  --text-muted: var(--gray-300); /* gray-500 measured 3.7:1 — fails AA, gray-300 passes */
+  --text-on-brand: var(--white);
+  --text-link: var(--red-500); /* 4.0:1 — best available red on navy-900, see note above */
+  --text-link-hover: var(--gold-400); /* 10.6:1 — PASS AA */
+
+  --brand-primary: var(--red-600); /* fills stay red-600: white-on-red-600 5.1:1 passes, red-500 (4.4:1) doesn't */
+  --brand-primary-hover: var(--red-700);
+  --brand-primary-active: var(--red-500);
+  --brand-accent: var(--navy-500); /* navy-700 would nearly vanish on navy-900; navy-500 gives 9.0:1 white text */
+  --brand-accent-hover: var(--navy-600);
+
+  --border-default: rgba(255, 255, 255, 0.12);
+  --border-strong: rgba(255, 255, 255, 0.24);
+
+  --error-600: var(--red-500); /* same red-on-dark constraint as text-link */
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.55);
+  /* navy-tinted shadows (the light-mode default) are invisible against a navy-900 page */
+
+  --scrim: rgba(0, 0, 0, 0.6);
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "type": "branch",
+    "name": { "lo": "ສາຂາໃຫຍ່ ນະຄອນຫຼວງວຽງຈັນ", "en": "Vientiane Capital Head Branch", "zh": "万象总行" },
+    "provinceCode": "vientiane",
+    "province": { "lo": "ນະຄອນຫຼວງວຽງຈັນ", "en": "Vientiane Capital", "zh": "万象首都" },
+    "address": { "lo": "ຖະໜົນລ້ານຊ້າງ, ບ້ານຫັດສະດີ, ເມືອງຈັນທະບູລີ", "en": "Lane Xang Avenue, Hatsady Village, Chanthabuly District", "zh": "澜沧大道,哈萨迪村,占塔布里县" },
+    "phone": "021 213 200",
+    "hours": "08:00–16:00 (ຈ–ສ)"
+  },
+  {
+    "id": 2,
+    "type": "branch",
+    "name": { "lo": "ສາຂາໂພນສີນວນ", "en": "Phonsinuan Branch", "zh": "蓬西暖分行" },
+    "provinceCode": "vientiane",
+    "province": { "lo": "ນະຄອນຫຼວງວຽງຈັນ", "en": "Vientiane Capital", "zh": "万象首都" },
+    "address": { "lo": "ຖະໜົນທ່າດື່ອ, ບ້ານໂພນສີນວນ, ເມືອງໄຊເສດຖາ", "en": "Thadeua Road, Phonsinuan Village, Xaysettha District", "zh": "塔德瓦路,蓬西暖村,赛色达县" },
+    "phone": "021 415 022",
+    "hours": "08:00–16:00 (ຈ–ສ)"
+  },
+  {
+    "id": 3,
+    "type": "atm",
+    "name": { "lo": "ຕູ້ ATM ຕະຫຼາດເຊົ້າ", "en": "Talat Sao ATM", "zh": "早市自动取款机" },
+    "provinceCode": "vientiane",
+    "province": { "lo": "ນະຄອນຫຼວງວຽງຈັນ", "en": "Vientiane Capital", "zh": "万象首都" },
+    "address": { "lo": "ສູນການຄ້າຕະຫຼາດເຊົ້າ, ຊັ້ນ 1", "en": "Talat Sao Mall, 1st Floor", "zh": "早市商城1楼" },
+    "phone": "021 213 200",
+    "hours": "24 ຊົ່ວໂມງ"
+  },
+  {
+    "id": 4,
+    "type": "atm",
+    "name": { "lo": "ຕູ້ ATM ສະໜາມບິນວັດໄຕ", "en": "Wattay Airport ATM", "zh": "瓦岱机场自动取款机" },
+    "provinceCode": "vientiane",
+    "province": { "lo": "ນະຄອນຫຼວງວຽງຈັນ", "en": "Vientiane Capital", "zh": "万象首都" },
+    "address": { "lo": "ສະໜາມບິນສາກົນວັດໄຕ, ຫ້ອງໂຖງຜູ້ໂດຍສານ", "en": "Wattay International Airport, Passenger Hall", "zh": "瓦岱国际机场,旅客大厅" },
+    "phone": "021 213 200",
+    "hours": "24 ຊົ່ວໂມງ"
+  },
+  {
+    "id": 5,
+    "type": "branch",
+    "name": { "lo": "ສາຂາແຂວງຫຼວງພະບາງ", "en": "Luang Prabang Branch", "zh": "琅勃拉邦分行" },
+    "provinceCode": "luang-prabang",
+    "province": { "lo": "ແຂວງຫຼວງພະບາງ", "en": "Luang Prabang Province", "zh": "琅勃拉邦省" },
+    "address": { "lo": "ຖະໜົນສີສະຫວັງວົງ, ບ້ານວັດເສນ, ເມືອງຫຼວງພະບາງ", "en": "Sisavangvong Road, Vat Sene Village, Luang Prabang", "zh": "西萨旺冯路,瓦森村,琅勃拉邦市" },
+    "phone": "071 212 090",
+    "hours": "08:00–16:00 (ຈ–ສ)"
+  },
+  {
+    "id": 6,
+    "type": "atm",
+    "name": { "lo": "ຕູ້ ATM ຕະຫຼາດຄ່ຳຫຼວງພະບາງ", "en": "Luang Prabang Night Market ATM", "zh": "琅勃拉邦夜市自动取款机" },
+    "provinceCode": "luang-prabang",
+    "province": { "lo": "ແຂວງຫຼວງພະບາງ", "en": "Luang Prabang Province", "zh": "琅勃拉邦省" },
+    "address": { "lo": "ຖະໜົນສີສະຫວັງວົງ, ໃກ້ຕະຫຼາດຄ່ຳ", "en": "Sisavangvong Road, near the Night Market", "zh": "西萨旺冯路,近夜市" },
+    "phone": "071 212 090",
+    "hours": "24 ຊົ່ວໂມງ"
+  },
+  {
+    "id": 7,
+    "type": "branch",
+    "name": { "lo": "ສາຂາແຂວງສະຫວັນນະເຂດ", "en": "Savannakhet Branch", "zh": "沙湾拿吉分行" },
+    "provinceCode": "savannakhet",
+    "province": { "lo": "ແຂວງສະຫວັນນະເຂດ", "en": "Savannakhet Province", "zh": "沙湾拿吉省" },
+    "address": { "lo": "ຖະໜົນລະຕະນະວົງສາ, ເມືອງໄກສອນ ພົມວິຫານ", "en": "Ratsavongsa Road, Kaysone Phomvihane District", "zh": "拉萨冯萨路,凯山丰威汉县" },
+    "phone": "041 212 455",
+    "hours": "08:00–16:00 (ຈ–ສ)"
+  },
+  {
+    "id": 8,
+    "type": "atm",
+    "name": { "lo": "ຕູ້ ATM ຂົວມິດຕະພາບ 2", "en": "2nd Friendship Bridge ATM", "zh": "第二友谊大桥自动取款机" },
+    "provinceCode": "savannakhet",
+    "province": { "lo": "ແຂວງສະຫວັນນະເຂດ", "en": "Savannakhet Province", "zh": "沙湾拿吉省" },
+    "address": { "lo": "ດ່ານສາກົນຂົວມິດຕະພາບລາວ-ໄທ 2", "en": "Lao-Thai Friendship Bridge II Checkpoint", "zh": "老泰第二友谊大桥口岸" },
+    "phone": "041 212 455",
+    "hours": "24 ຊົ່ວໂມງ"
+  },
+  {
+    "id": 9,
+    "type": "branch",
+    "name": { "lo": "ສາຂາແຂວງຈຳປາສັກ", "en": "Champasak Branch", "zh": "占巴塞分行" },
+    "provinceCode": "champasak",
+    "province": { "lo": "ແຂວງຈຳປາສັກ", "en": "Champasak Province", "zh": "占巴塞省" },
+    "address": { "lo": "ຖະໜົນເລກທີ 13 ໃຕ້, ເມືອງປາກເຊ", "en": "Route 13 South, Pakse District", "zh": "13号南路,巴色市" },
+    "phone": "031 212 077",
+    "hours": "08:00–16:00 (ຈ–ສ)"
+  },
+  {
+    "id": 10,
+    "type": "atm",
+    "name": { "lo": "ຕູ້ ATM ຕະຫຼາດດາວເຮືອງ", "en": "Dao Heuang Market ATM", "zh": "道汉市场自动取款机" },
+    "provinceCode": "champasak",
+    "province": { "lo": "ແຂວງຈຳປາສັກ", "en": "Champasak Province", "zh": "占巴塞省" },
+    "address": { "lo": "ຕະຫຼາດດາວເຮືອງ, ເມືອງປາກເຊ", "en": "Dao Heuang Market, Pakse District", "zh": "道汉市场,巴色市" },
+    "phone": "031 212 077",
+    "hours": "24 ຊົ່ວໂມງ"
+  }
+]

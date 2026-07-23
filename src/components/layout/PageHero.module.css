@@ -1,0 +1,36 @@
+.hero {
+  background: var(--brand-primary);
+  color: var(--text-on-brand);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  padding: var(--space-12) 0;
+}
+
+.lg {
+  padding: var(--space-20) 0;
+}
+
+.title {
+  font-size: var(--text-display);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+  max-width: 40rem;
+}
+
+.lg .title {
+  font-size: var(--text-display-lg);
+}
+
+.subtitle {
+  margin-top: var(--space-4);
+  font-size: var(--text-body-lg);
+  line-height: var(--leading-normal);
+  max-width: 36rem;
+  /* full opacity, not dimmed: measured 4.49:1 at 92% opacity — just under WCAG AA's 4.5:1 */
+}
+
+.actions {
+  margin-top: var(--space-6);
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}

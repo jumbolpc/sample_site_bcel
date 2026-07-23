@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "category": "personal",
+    "icon": "wallet",
+    "name": { "lo": "ບັນຊີເງິນຝາກອອມທ້ອນ", "en": "Savings Account", "zh": "储蓄账户" },
+    "desc": {
+      "lo": "ບັນຊີເງິນຝາກພື້ນຖານສຳລັບການອອມ ພ້ອມດອກເບ້ຍ ແລະ ເຂົ້າເຖິງໄດ້ທຸກສາຂາ",
+      "en": "A basic savings account with interest, accessible at every branch nationwide.",
+      "zh": "基础储蓄账户,享有利息,全国各网点均可办理。"
+    },
+    "highlights": [
+      { "lo": "ເປີດບັນຊີໄດ້ຕັ້ງແຕ່ 50,000 ກີບ", "en": "Open with as little as 50,000 LAK", "zh": "最低5万基普即可开户" },
+      { "lo": "ບໍ່ມີຄ່າທຳນຽມລາຍເດືອນ", "en": "No monthly maintenance fee", "zh": "无月度维护费" },
+      { "lo": "ໃຊ້ຮ່ວມກັບ BCEL One ໄດ້ທັນທີ", "en": "Works instantly with BCEL One", "zh": "可立即配合BCEL One使用" }
+    ]
+  },
+  {
+    "id": 2,
+    "category": "personal",
+    "icon": "credit-card",
+    "name": { "lo": "ບັດເດບິດ BCEL", "en": "BCEL Debit Card", "zh": "BCEL借记卡" },
+    "desc": {
+      "lo": "ບັດເດບິດໃຊ້ຈ່າຍ ແລະ ຖອນເງິນສົດໄດ້ທົ່ວປະເທດ ແລະ ຕ່າງປະເທດ",
+      "en": "A debit card for everyday spending and cash withdrawals, at home and abroad.",
+      "zh": "借记卡可用于日常消费及境内外取现。"
+    },
+    "highlights": [
+      { "lo": "ໃຊ້ໄດ້ທີ່ຕູ້ ATM ທົ່ວປະເທດ", "en": "Works at ATMs nationwide", "zh": "全国ATM通用" },
+      { "lo": "ຮອງຮັບການຊື້ເຄື່ອງອອນລາຍ", "en": "Supports online purchases", "zh": "支持线上购物" },
+      { "lo": "ແຈ້ງເຕືອນທຸລະກຳຜ່ານ BCEL One", "en": "Transaction alerts via BCEL One", "zh": "交易提醒通过BCEL One推送" }
+    ]
+  },
+  {
+    "id": 3,
+    "category": "personal",
+    "icon": "piggy-bank",
+    "name": { "lo": "ເງິນຝາກປະຈຳ", "en": "Fixed Deposit", "zh": "定期存款" },
+    "desc": {
+      "lo": "ຝາກເງິນໄລຍະກຳນົດ ໄດ້ດອກເບ້ຍສູງກວ່າບັນຊີອອມທ້ອນທົ່ວໄປ",
+      "en": "Lock in your savings for a fixed term and earn a higher interest rate.",
+      "zh": "存入固定期限,享受高于活期的利率。"
+    },
+    "highlights": [
+      { "lo": "ໄລຍະເລືອກໄດ້ 3-24 ເດືອນ", "en": "Terms from 3 to 24 months", "zh": "期限3至24个月可选" },
+      { "lo": "ດອກເບ້ຍສູງສຸດ 6.2% ຕໍ່ປີ", "en": "Rates up to 6.2% p.a.", "zh": "年利率最高6.2%" },
+      { "lo": "ຮັບເປັນເງິນກີບ ຫຼື ໂດລາ", "en": "Available in LAK or USD", "zh": "可选基普或美元" }
+    ]
+  },
+  {
+    "id": 4,
+    "category": "business",
+    "icon": "briefcase",
+    "name": { "lo": "ບັນຊີທຸລະກິດ", "en": "Business Current Account", "zh": "企业活期账户" },
+    "desc": {
+      "lo": "ບັນຊີກະແສລາຍວັນສຳລັບຮ້ານຄ້າ ແລະ ວິສາຫະກິດ ຄຸ້ມຄອງເງິນສົດຄ່ອງແຄ້ວ",
+      "en": "A current account built for shops and enterprises to manage cash flow smoothly.",
+      "zh": "面向商户与企业的活期账户,轻松管理现金流。"
+    },
+    "highlights": [
+      { "lo": "ໂອນເງິນຈຳນວນຫຼວງໄດ້ໃນມື້ດຽວ", "en": "Same-day high-value transfers", "zh": "大额转账当日到账" },
+      { "lo": "ອອກ statement ອັດຕະໂນມັດ", "en": "Automated statements", "zh": "自动生成对账单" },
+      { "lo": "ຮອງຮັບຫຼາຍຜູ້ໃຊ້ໃນບັນຊີດຽວ", "en": "Multi-user account access", "zh": "支持多用户账户权限" }
+    ]
+  },
+  {
+    "id": 5,
+    "category": "business",
+    "icon": "landmark",
+    "name": { "lo": "ສິນເຊື່ອທຸລະກິດ SME", "en": "SME Business Loan", "zh": "中小企业贷款" },
+    "desc": {
+      "lo": "ສະໜັບສະໜູນທຶນໝູນວຽນ ແລະ ການຂະຫຍາຍທຸລະກິດຂະໜາດນ້ອຍ-ກາງ",
+      "en": "Working capital and expansion financing for small and medium enterprises.",
+      "zh": "为中小企业提供周转资金与扩张融资支持。"
+    },
+    "highlights": [
+      { "lo": "ວົງເງິນສູງສຸດ 2,000 ລ້ານກີບ", "en": "Financing up to 2 billion LAK", "zh": "最高可贷20亿基普" },
+      { "lo": "ໄລຍະຜ່ອນຊຳລະສູງສຸດ 7 ປີ", "en": "Repayment terms up to 7 years", "zh": "还款期限最长7年" },
+      { "lo": "ທີ່ປຶກສາທຸລະກິດໃຫ້ຄຳແນະນຳຟຣີ", "en": "Free business advisory support", "zh": "免费企业顾问支持" }
+    ]
+  },
+  {
+    "id": 6,
+    "category": "business",
+    "icon": "receipt",
+    "name": { "lo": "ບໍລິການເກັບເງິນຮ້ານຄ້າ", "en": "Merchant Payment Collection", "zh": "商户收款服务" },
+    "desc": {
+      "lo": "ຮັບຊຳລະຄ່າສິນຄ້າຜ່ານ QR ແລະ ບັດ ພ້ອມລາຍງານຍອດຂາຍແບບ realtime",
+      "en": "Accept QR and card payments with real-time sales reporting.",
+      "zh": "支持二维码及银行卡收款,实时销售报表。"
+    },
+    "highlights": [
+      { "lo": "ຄ່າທຳນຽມທຸລະກຳຕໍ່າ", "en": "Low transaction fees", "zh": "交易手续费低" },
+      { "lo": "ເງິນເຂົ້າບັນຊີພາຍໃນມື້ຖັດໄປ", "en": "Next-day settlement", "zh": "次日到账" },
+      { "lo": "Dashboard ຕິດຕາມຍອດຂາຍ", "en": "Sales tracking dashboard", "zh": "销售追踪仪表盘" }
+    ]
+  },
+  {
+    "id": 7,
+    "category": "digital",
+    "icon": "smartphone",
+    "name": { "lo": "BCEL One", "en": "BCEL One Mobile App", "zh": "BCEL One 手机应用" },
+    "desc": {
+      "lo": "ແອັບທະນາຄານມືຖືສຳລັບໂອນ, ຈ່າຍບິນ, ແລະ ຄຸ້ມຄອງບັນຊີໄດ້ທຸກທີ່ທຸກເວລາ",
+      "en": "The mobile banking app for transfers, bill payments, and account management anywhere.",
+      "zh": "手机银行应用,随时随地转账、缴费与管理账户。"
+    },
+    "highlights": [
+      { "lo": "ໂອນເງິນທັນທີ 24 ຊົ່ວໂມງ", "en": "Instant transfers, 24/7", "zh": "全天候即时转账" },
+      { "lo": "ຈ່າຍບິນໄຟຟ້າ-ນ້ຳປະປາໃນແອັບດຽວ", "en": "Pay electricity & water bills in one app", "zh": "水电费一站式缴纳" },
+      { "lo": "ຢືນຢັນຕົວຕົນດ້ວຍໃບໜ້າ", "en": "Facial-recognition login", "zh": "人脸识别登录" }
+    ]
+  },
+  {
+    "id": 8,
+    "category": "digital",
+    "icon": "qr-code",
+    "name": { "lo": "LAO QR Payment", "en": "LAO QR Payment", "zh": "老挝二维码支付" },
+    "desc": {
+      "lo": "ສະແກນຈ່າຍດ້ວຍ QR ມາດຕະຖານແຫ່ງຊາດ ໃຊ້ໄດ້ຮ້ານຄ້າທົ່ວປະເທດ",
+      "en": "Scan-to-pay using the national QR standard, accepted at merchants nationwide.",
+      "zh": "使用国家统一二维码标准扫码支付,全国商户通用。"
+    },
+    "highlights": [
+      { "lo": "ບໍ່ຕ້ອງພົກເງິນສົດ", "en": "No cash needed", "zh": "无需携带现金" },
+      { "lo": "ໃຊ້ຂ້າມທະນາຄານໄດ້", "en": "Works across banks", "zh": "支持跨行使用" },
+      { "lo": "ປອດໄພດ້ວຍລະຫັດຄັ້ງດຽວ", "en": "Secured with one-time codes", "zh": "一次性验证码保障安全" }
+    ]
+  },
+  {
+    "id": 9,
+    "category": "digital",
+    "icon": "shield-check",
+    "name": { "lo": "ຢືນຢັນຕົວຕົນອອນລາຍ (eKYC)", "en": "Online Identity Verification (eKYC)", "zh": "线上身份认证(eKYC)" },
+    "desc": {
+      "lo": "ເປີດບັນຊີໃໝ່ຜ່ານມືຖືໄດ້ໂດຍບໍ່ຕ້ອງໄປສາຂາ",
+      "en": "Open a new account from your phone without visiting a branch.",
+      "zh": "无需前往网点,通过手机即可开立新账户。"
+    },
+    "highlights": [
+      { "lo": "ໃຊ້ເວລາເປີດບັນຊີ 10 ນາທີ", "en": "Account opening in 10 minutes", "zh": "10分钟完成开户" },
+      { "lo": "ຢືນຢັນດ້ວຍບັດປະຈຳຕົວ", "en": "Verified with national ID", "zh": "使用身份证核验" },
+      { "lo": "ຂໍ້ມູນເຂົ້າລະຫັດປອດໄພ", "en": "Data encrypted end-to-end", "zh": "数据全程加密" }
+    ]
+  },
+  {
+    "id": 10,
+    "category": "international",
+    "icon": "send",
+    "name": { "lo": "ໂອນເງິນຕ່າງປະເທດ", "en": "International Money Transfer", "zh": "国际汇款" },
+    "desc": {
+      "lo": "ໂອນເງິນອອກ-ເຂົ້າຕ່າງປະເທດຜ່ານເຄືອຂ່າຍທະນາຄານຄູ່ຄ້າທົ່ວໂລກ",
+      "en": "Send and receive money abroad through our global partner bank network.",
+      "zh": "通过全球合作银行网络办理境外汇入汇出。"
+    },
+    "highlights": [
+      { "lo": "ຄອບຄຸມກວ່າ 60 ປະເທດ", "en": "Coverage in 60+ countries", "zh": "覆盖60多个国家" },
+      { "lo": "ອັດຕາແລກປ່ຽນແຂ່ງຂັນໄດ້", "en": "Competitive exchange rates", "zh": "汇率具竞争力" },
+      { "lo": "ຕິດຕາມສະຖານະການໂອນອອນລາຍ", "en": "Track transfer status online", "zh": "在线追踪汇款状态" }
+    ]
+  },
+  {
+    "id": 11,
+    "category": "international",
+    "icon": "globe",
+    "name": { "lo": "ບັນຊີເງິນຕາຕ່າງປະເທດ", "en": "Foreign Currency Account", "zh": "外币账户" },
+    "desc": {
+      "lo": "ຖືເງິນຝາກເປັນ USD, THB, ຫຼື EUR ເພື່ອບໍລິຫານຄວາມສ່ຽງອັດຕາແລກປ່ຽນ",
+      "en": "Hold savings in USD, THB, or EUR to manage exchange-rate risk.",
+      "zh": "以美元、泰铢或欧元持有存款,管理汇率风险。"
+    },
+    "highlights": [
+      { "lo": "ຮອງຮັບ 3 ສະກຸນເງິນຫຼັກ", "en": "Supports 3 major currencies", "zh": "支持三种主要货币" },
+      { "lo": "ໂອນລະຫວ່າງບັນຊີສະກຸນເງິນໄດ້", "en": "Transfer between currency accounts", "zh": "支持币种账户间转账" },
+      { "lo": "ດອກເບ້ຍຕາມສະກຸນເງິນ", "en": "Interest rates per currency", "zh": "按币种计息" }
+    ]
+  },
+  {
+    "id": 12,
+    "category": "international",
+    "icon": "file-text",
+    "name": { "lo": "Letter of Credit (L/C)", "en": "Letter of Credit (L/C)", "zh": "信用证(L/C)" },
+    "desc": {
+      "lo": "ຮັບປະກັນການຊຳລະເງິນສຳລັບການນຳເຂົ້າ-ສົ່ງອອກລະຫວ່າງປະເທດ",
+      "en": "Payment guarantees for cross-border import and export trade.",
+      "zh": "为跨境进出口贸易提供付款保障。"
+    },
+    "highlights": [
+      { "lo": "ຫຼຸດຄວາມສ່ຽງທາງການຄ້າ", "en": "Reduces trade risk", "zh": "降低贸易风险" },
+      { "lo": "ທີ່ປຶກສາການຄ້າຕ່າງປະເທດ", "en": "International trade advisory", "zh": "国际贸易顾问支持" },
+      { "lo": "ເຄືອຂ່າຍທະນາຄານຄູ່ຄ້າກວ້າງຂວາງ", "en": "Wide correspondent bank network", "zh": "广泛的代理行网络" }
+    ]
+  }
+]

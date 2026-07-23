@@ -1,0 +1,48 @@
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-en);
+  cursor: pointer;
+}
+
+.nativeInput {
+  position: absolute;
+  width: var(--visually-hidden-size);
+  height: var(--visually-hidden-size);
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.circle {
+  width: var(--control-box-size);
+  height: var(--control-box-size);
+  flex-shrink: 0;
+  border-radius: var(--radius-circle);
+  border: var(--border-width-control) solid var(--border-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.12s ease;
+}
+
+.nativeInput:checked + .circle {
+  border-color: var(--brand-primary);
+}
+
+.nativeInput:focus-visible + .circle {
+  box-shadow: var(--shadow-focus);
+}
+
+.dot {
+  width: var(--radio-dot-size);
+  height: var(--radio-dot-size);
+  border-radius: var(--radius-circle);
+  background: var(--brand-primary);
+}
+
+.text {
+  font-size: var(--text-body);
+  color: var(--text-primary);
+}

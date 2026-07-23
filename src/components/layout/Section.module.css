@@ -1,0 +1,20 @@
+.section {
+  padding: var(--space-16) 0;
+}
+
+.page {
+  background: var(--surface-page);
+}
+
+.sunken {
+  background: var(--surface-sunken);
+}
+
+.inverse {
+  background: var(--surface-inverse);
+  color: var(--white);
+}
+
+.card {
+  background: var(--surface-card);
+}

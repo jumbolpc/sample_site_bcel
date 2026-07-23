@@ -1,0 +1,18 @@
+.link {
+  position: absolute;
+  top: -3rem;
+  left: var(--space-4);
+  z-index: var(--z-toast);
+  padding: var(--space-3) var(--space-5);
+  background: var(--brand-primary);
+  color: var(--text-on-brand);
+  font-family: var(--font-en);
+  font-weight: var(--weight-bold);
+  border-radius: var(--radius-md);
+  transition: top 0.15s ease;
+}
+
+.link:focus-visible {
+  top: var(--space-4);
+  box-shadow: var(--shadow-focus);
+}

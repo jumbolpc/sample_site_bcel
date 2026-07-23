@@ -1,0 +1,12 @@
+.container {
+  width: 100%;
+  max-width: 75rem; /* 1200px, per spec section 9.1 */
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding: 0 var(--space-6);
+  }
+}

@@ -1,0 +1,193 @@
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.heroCtaPrimary {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.625rem var(--space-5);
+  border-radius: var(--radius-md);
+  background: var(--white);
+  color: var(--brand-primary);
+  font-family: var(--font-en);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-body);
+  transition: background-color 0.15s ease;
+}
+
+.heroCtaPrimary:hover {
+  background: var(--gray-100);
+  color: var(--brand-primary);
+}
+
+.heroCtaGhost {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5625rem var(--space-5);
+  border-radius: var(--radius-md);
+  border: var(--border-width-hairline) solid var(--white);
+  color: var(--white);
+  font-family: var(--font-en);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-body);
+  transition: background-color 0.15s ease;
+}
+
+.heroCtaGhost:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: var(--white);
+}
+
+.sectionHead {
+  margin-bottom: var(--space-8);
+}
+
+.sectionTitle {
+  font-family: var(--font-en);
+  font-size: var(--text-h1);
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.sectionSubtitle {
+  margin-top: var(--space-2);
+  font-family: var(--font-en);
+  font-size: var(--text-body-lg);
+  color: var(--text-secondary);
+}
+
+.productGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 640px) {
+  .productGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .productGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.productCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  height: 100%;
+}
+
+.productIcon {
+  width: var(--icon-2xl);
+  height: var(--icon-2xl);
+  color: var(--brand-primary);
+}
+
+.productName {
+  font-family: var(--font-en);
+  font-size: var(--text-h3);
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.productDesc {
+  font-family: var(--font-en);
+  font-size: var(--text-body-sm);
+  color: var(--text-secondary);
+  line-height: var(--leading-normal);
+  flex: 1;
+}
+
+.productLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-family: var(--font-en);
+  font-size: var(--text-body-sm);
+  font-weight: var(--weight-bold);
+  color: var(--text-link);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-8);
+}
+
+@media (min-width: 1024px) {
+  .statsGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.newsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 1024px) {
+  .newsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.newsCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.newsMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.newsDate {
+  font-family: var(--font-en);
+  font-size: var(--text-caption);
+  color: var(--text-muted);
+}
+
+.newsTitle {
+  font-family: var(--font-en);
+  font-size: var(--text-h3);
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.newsExcerpt {
+  font-family: var(--font-en);
+  font-size: var(--text-body-sm);
+  color: var(--text-secondary);
+  line-height: var(--leading-normal);
+}
+
+.closingCta {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.closingTitle {
+  font-family: var(--font-en);
+  font-size: var(--text-h1);
+  font-weight: var(--weight-bold);
+  color: var(--white);
+}
+
+.closingSubtitle {
+  font-family: var(--font-en);
+  font-size: var(--text-body-lg);
+  color: var(--navy-100);
+  max-width: 32rem;
+}

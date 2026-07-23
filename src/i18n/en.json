@@ -1,0 +1,313 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "investment": "Investment",
+    "contact": "Contact"
+  },
+  "header": {
+    "cta": "BCEL One",
+    "languageSwitcherLabel": "Change language",
+    "themeToggleLabel": "Toggle dark mode",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "homeLinkLabel": "Modern BCEL home",
+    "mainNavLabel": "Main menu",
+    "mobileNavLabel": "Main menu (mobile)"
+  },
+  "footer": {
+    "tagline": "Modern BCEL — Banque Pour Le Commerce Exterieur Lao Public. Trusted banking services for everyone.",
+    "columns": {
+      "about": {
+        "heading": "About",
+        "aboutUs": "About Us",
+        "investment": "Investment",
+        "careers": "Careers"
+      },
+      "services": {
+        "heading": "Services",
+        "personal": "Personal Banking",
+        "business": "Business Banking",
+        "digital": "Digital Banking"
+      },
+      "contact": {
+        "heading": "Contact",
+        "contactUs": "Contact Us",
+        "branchFinder": "Find Branch/ATM",
+        "callCenter": "Call Center"
+      }
+    },
+    "socialWebsite": "Official website",
+    "socialEmail": "Email",
+    "socialPhone": "Call",
+    "disclaimer": "⚠ This is a prototype/demo website built for demonstration purposes — not the official BCEL website. All information, rates, and figures are fictional, for design purposes only.",
+    "copyright": "Modern BCEL. All rights reserved.",
+    "designedBy": "Designed with the BCEL Design System"
+  },
+  "common": {
+    "close": "Close",
+    "remove": "Remove",
+    "skipToContent": "Skip to main content"
+  },
+  "home": {
+    "hero": {
+      "title": "A trusted bank for every step of your financial journey",
+      "subtitle": "BCEL offers modern, secure, and accessible banking services for everyone in Laos.",
+      "ctaPrimary": "Open an Account",
+      "ctaSecondary": "Explore Services"
+    },
+    "products": {
+      "heading": "Featured Products",
+      "subheading": "Banking services designed for every need.",
+      "viewMore": "Learn more"
+    },
+    "rates": {
+      "heading": "Exchange & Interest Rates",
+      "fxTab": "Exchange Rates",
+      "depositTab": "Deposit Rates",
+      "fxCurrency": "Currency",
+      "fxBuy": "Buy",
+      "fxSell": "Sell",
+      "depositTerm": "Term",
+      "depositRateLak": "Rate (LAK)",
+      "depositRateUsd": "Rate (USD)",
+      "updatedAt": "Last updated",
+      "disclaimer": "Sample data for demonstration only — not real rates.",
+      "months": "months"
+    },
+    "stats": {
+      "heading": "BCEL by the Numbers",
+      "yearsExperience": "Years of Experience",
+      "branches": "Branches Nationwide",
+      "atms": "ATMs",
+      "bcelOneUsers": "BCEL One Users"
+    },
+    "news": {
+      "heading": "News & Promotions",
+      "viewAll": "View all news"
+    },
+    "branchFinder": {
+      "heading": "Find a Branch or ATM",
+      "searchPlaceholder": "Search by name or address...",
+      "provinceLabel": "Province",
+      "allProvinces": "All Provinces",
+      "viewAll": "View all locations",
+      "noResults": "No results found",
+      "typeBranch": "Branch",
+      "typeAtm": "ATM",
+      "typeLabel": "Type",
+      "allTypes": "All",
+      "foundPrefix": "Found",
+      "foundUnit": "locations"
+    },
+    "closingCta": {
+      "heading": "Ready to get started with BCEL?",
+      "subtitle": "Open an account or talk to our team today.",
+      "button": "Contact Us"
+    }
+  },
+  "pages": {
+    "home": {
+      "title": "Home"
+    },
+    "about": {
+      "title": "About Us"
+    },
+    "services": {
+      "title": "Products & Services"
+    },
+    "investment": {
+      "title": "Investment"
+    },
+    "contact": {
+      "title": "Contact Us"
+    },
+    "notFound": {
+      "title": "404",
+      "message": "The page you're looking for doesn't exist",
+      "backHome": "Back to Home"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "About BCEL",
+      "subtitle": "A national bank that has stood alongside Laos' economic development for decades"
+    },
+    "history": {
+      "heading": "Our History"
+    },
+    "vision": {
+      "heading": "Vision"
+    },
+    "mission": {
+      "heading": "Mission"
+    },
+    "values": {
+      "heading": "Core Values"
+    },
+    "executives": {
+      "heading": "Executive Leadership"
+    },
+    "awards": {
+      "heading": "Awards & Recognition"
+    },
+    "csr": {
+      "heading": "Corporate Social Responsibility"
+    }
+  },
+  "services": {
+    "hero": {
+      "title": "Products & Services",
+      "subtitle": "Full-service banking for individuals, businesses, digital users, and cross-border trade"
+    },
+    "categories": {
+      "personal": "Personal",
+      "business": "Business",
+      "digital": "Digital",
+      "international": "International"
+    },
+    "detailsButton": "View Details",
+    "highlightsHeading": "Highlights",
+    "loanCalculator": {
+      "heading": "Loan Calculator",
+      "subheading": "Estimate the monthly payment for a personal loan",
+      "amountLabel": "Loan Amount (LAK)",
+      "termLabel": "Term (Months)",
+      "rateLabel": "Annual Interest Rate (%)",
+      "monthlyPayment": "Monthly Payment",
+      "totalInterest": "Total Interest",
+      "totalPayment": "Total Payment",
+      "scheduleHeading": "Repayment Schedule (First 12 Installments)",
+      "month": "Month",
+      "payment": "Payment",
+      "principal": "Principal",
+      "interest": "Interest",
+      "balance": "Balance",
+      "disclaimer": "This is a preliminary estimate for reference only — not an actual loan offer."
+    },
+    "fees": {
+      "heading": "Fee Comparison",
+      "nameCol": "Item",
+      "amountCol": "Fee",
+      "disclaimer": "Sample data for demonstration only — not real fees."
+    },
+    "allServicesHeading": "All Services"
+  },
+  "investment": {
+    "hero": {
+      "title": "Investment",
+      "subtitle": "Investment products for customers and information for our shareholders"
+    },
+    "tabs": {
+      "products": "Investment Products",
+      "ir": "Investor Relations"
+    },
+    "products": {
+      "heading": "Investment Products"
+    },
+    "depositCalculator": {
+      "heading": "Deposit Interest Calculator",
+      "subheading": "Estimate the interest you'll earn on a fixed deposit",
+      "amountLabel": "Deposit Amount (LAK)",
+      "termLabel": "Term (Months)",
+      "rateLabel": "Annual Interest Rate (%)",
+      "compoundingLabel": "Interest Method",
+      "simple": "Simple",
+      "compound": "Compound",
+      "interestEarned": "Interest Earned",
+      "maturityAmount": "Maturity Amount",
+      "disclaimer": "This is a preliminary estimate for reference only — not a guaranteed rate."
+    },
+    "depositRates": {
+      "heading": "Deposit Rates by Term"
+    },
+    "stock": {
+      "heading": "Stock Information",
+      "price": "Closing Price",
+      "change": "Change",
+      "marketCap": "Market Cap",
+      "asOf": "As of",
+      "disclaimer": "Sample stock data for demonstration only — not a real share price.",
+      "unitBillion": "billion LAK"
+    },
+    "financials": {
+      "heading": "Financial Performance",
+      "totalAssets": "Total Assets",
+      "netProfit": "Net Profit",
+      "roe": "Return on Equity (ROE)",
+      "npl": "Non-Performing Loans (NPL)",
+      "year": "Year",
+      "disclaimer": "Sample financial data for demonstration only — not real figures.",
+      "unitBillion": "billion LAK"
+    },
+    "shareholders": {
+      "heading": "Shareholder Structure",
+      "disclaimer": "Sample data for demonstration only — not the real shareholder structure."
+    },
+    "reports": {
+      "heading": "Reports & Announcements",
+      "download": "Download",
+      "types": {
+        "annual": "Annual Report",
+        "financial": "Financial Statement",
+        "announcement": "Announcement"
+      }
+    },
+    "calendar": {
+      "heading": "Investor Calendar"
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Contact Us",
+      "subtitle": "We're ready to listen and help with anything you need"
+    },
+    "form": {
+      "heading": "Send Us a Message",
+      "nameLabel": "Name",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone",
+      "subjectLabel": "Subject",
+      "subjectOptions": {
+        "general": "General Inquiry",
+        "product": "Product",
+        "complaint": "Complaint",
+        "partnership": "Business Partnership"
+      },
+      "messageLabel": "Message",
+      "consentLabel": "I agree to the Terms of Use and Privacy Policy",
+      "submitButton": "Send Message",
+      "submitting": "Sending...",
+      "successMessage": "Message sent successfully — we'll get back to you soon",
+      "demoNotice": "⚠ This is a demo form — nothing you enter is sent anywhere",
+      "errors": {
+        "required": "This field is required",
+        "email": "Invalid email format",
+        "phone": "Phone number must be 8–12 digits",
+        "messageMin": "Message must be at least 10 characters",
+        "consent": "Please accept the terms"
+      }
+    },
+    "info": {
+      "heading": "Contact Information",
+      "addressLabel": "Head Office Address",
+      "address": "Lane Xang Avenue, Hatsady Village, Chanthabuly District, Vientiane Capital, Lao PDR",
+      "phoneLabel": "Phone",
+      "phone": "021 213 200",
+      "emailLabel": "Email",
+      "email": "info@bcel.demo.la",
+      "hoursLabel": "Business Hours",
+      "hours": "Mon–Fri: 08:00–16:00 (closed on public holidays)",
+      "callCenterLabel": "Call Center",
+      "callCenter": "1499 (toll-free, 24/7)",
+      "socialLabel": "Follow Us"
+    },
+    "faq": {
+      "heading": "Frequently Asked Questions"
+    },
+    "branchFinder": {
+      "heading": "Find a Branch or ATM"
+    }
+  }
+}

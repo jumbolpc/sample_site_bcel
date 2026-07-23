@@ -1,0 +1,79 @@
+{
+  "products": [
+    {
+      "id": "fixed-deposit",
+      "icon": "piggy-bank",
+      "name": { "lo": "ເງິນຝາກປະຈຳ", "en": "Fixed Deposit", "zh": "定期存款" },
+      "desc": {
+        "lo": "ຝາກເງິນໄລຍະກຳນົດ 3-24 ເດືອນ ໄດ້ດອກເບ້ຍຄົງທີ່ ຄາດຄະເນຜົນຕອບແທນໄດ້ຊັດເຈນ",
+        "en": "Lock in savings for 3–24 months at a fixed rate with predictable returns.",
+        "zh": "存入3至24个月定期,固定利率,收益可预期。"
+      }
+    },
+    {
+      "id": "government-bond",
+      "icon": "landmark",
+      "name": { "lo": "ພັນທະບັດລັດຖະບານ", "en": "Government Bond", "zh": "政府债券" },
+      "desc": {
+        "lo": "ລົງທຶນໃນພັນທະບັດຄ້ຳປະກັນໂດຍລັດຖະບານ ຄວາມສ່ຽງຕ່ຳ ຜົນຕອບແທນສະໝ່ຳສະເໝີ",
+        "en": "Invest in government-backed bonds — low risk, steady returns.",
+        "zh": "投资政府担保债券,风险低、收益稳定。"
+      }
+    },
+    {
+      "id": "mutual-fund",
+      "icon": "trending-up",
+      "name": { "lo": "ກອງທຶນລວມ", "en": "Mutual Fund", "zh": "共同基金" },
+      "desc": {
+        "lo": "ໃຫ້ຜູ້ຈັດການກອງທຶນມືອາຊີບບໍລິຫານການລົງທຶນແທນທ່ານ ກະຈາຍຄວາມສ່ຽງອັດຕະໂນມັດ",
+        "en": "Let professional fund managers invest on your behalf, with built-in diversification.",
+        "zh": "由专业基金经理代为投资,自动分散风险。"
+      }
+    },
+    {
+      "id": "fx-account",
+      "icon": "globe",
+      "name": { "lo": "ບັນຊີເງິນຕາຕ່າງປະເທດ", "en": "Foreign Currency Account", "zh": "外币账户" },
+      "desc": {
+        "lo": "ຖືເງິນຝາກເປັນ USD, THB ຫຼື EUR ເພື່ອບໍລິຫານຄວາມສ່ຽງອັດຕາແລກປ່ຽນ",
+        "en": "Hold savings in USD, THB, or EUR to manage exchange-rate exposure.",
+        "zh": "以美元、泰铢或欧元持有存款,管理汇率风险。"
+      }
+    }
+  ],
+  "stock": {
+    "code": "BCEL",
+    "exchange": "LSX",
+    "name": { "lo": "ທະນາຄານການຄ້າຕ່າງປະເທດລາວ ມະຫາຊົນ", "en": "Banque Pour Le Commerce Exterieur Lao Public", "zh": "老挝外贸银行" },
+    "price": 6350,
+    "currency": "LAK",
+    "changePercent": 1.8,
+    "marketCapBillionLak": 4820,
+    "asOf": "2026-07-21"
+  },
+  "financials": [
+    { "year": 2022, "totalAssetsBillionLak": 42500, "netProfitBillionLak": 620, "roe": 12.1, "npl": 2.4 },
+    { "year": 2023, "totalAssetsBillionLak": 45800, "netProfitBillionLak": 705, "roe": 12.8, "npl": 2.2 },
+    { "year": 2024, "totalAssetsBillionLak": 49200, "netProfitBillionLak": 780, "roe": 13.4, "npl": 2.0 },
+    { "year": 2025, "totalAssetsBillionLak": 53100, "netProfitBillionLak": 865, "roe": 13.9, "npl": 1.8 },
+    { "year": 2026, "totalAssetsBillionLak": 57400, "netProfitBillionLak": 940, "roe": 14.3, "npl": 1.7 }
+  ],
+  "shareholders": [
+    { "name": { "lo": "ກະຊວງການເງິນ", "en": "Ministry of Finance", "zh": "财政部" }, "percent": 52.3 },
+    { "name": { "lo": "ນັກລົງທຶນສະຖາບັນຕ່າງປະເທດ", "en": "Foreign Institutional Investors", "zh": "境外机构投资者" }, "percent": 24.6 },
+    { "name": { "lo": "ນັກລົງທຶນສະຖາບັນພາຍໃນ", "en": "Domestic Institutional Investors", "zh": "境内机构投资者" }, "percent": 14.5 },
+    { "name": { "lo": "ນັກລົງທຶນລາຍຍ່ອຍ", "en": "Retail Investors", "zh": "个人投资者" }, "percent": 8.6 }
+  ],
+  "reports": [
+    { "id": 1, "title": { "lo": "ລາຍງານປະຈຳປີ 2025", "en": "2025 Annual Report", "zh": "2025年年度报告" }, "date": "2026-03-15", "type": "annual" },
+    { "id": 2, "title": { "lo": "ງົບການເງິນ ໄຕມາດ 2 ປີ 2026", "en": "Q2 2026 Financial Statement", "zh": "2026年第二季度财务报表" }, "date": "2026-07-10", "type": "financial" },
+    { "id": 3, "title": { "lo": "ແຈ້ງການປະຊຸມຜູ້ຖືຫຸ້ນສາມັນປະຈຳປີ", "en": "Notice of Annual General Meeting", "zh": "年度股东大会通知" }, "date": "2026-04-02", "type": "announcement" },
+    { "id": 4, "title": { "lo": "ລາຍງານປະຈຳປີ 2024", "en": "2024 Annual Report", "zh": "2024年年度报告" }, "date": "2025-03-20", "type": "annual" }
+  ],
+  "calendar": [
+    { "id": 1, "date": "2026-08-15", "title": { "lo": "ປະກາດຜົນປະກອບການ ໄຕມາດ 2/2026", "en": "Q2 2026 Earnings Announcement", "zh": "2026年第二季度业绩公告" } },
+    { "id": 2, "date": "2026-09-05", "title": { "lo": "ຈ່າຍເງິນປັນຜົນປະຈຳປີ 2025", "en": "2025 Annual Dividend Payment", "zh": "2025年度股息派发" } },
+    { "id": 3, "date": "2026-11-20", "title": { "lo": "ປະກາດຜົນປະກອບການ ໄຕມາດ 3/2026", "en": "Q3 2026 Earnings Announcement", "zh": "2026年第三季度业绩公告" } },
+    { "id": 4, "date": "2027-04-02", "title": { "lo": "ກອງປະຊຸມຜູ້ຖືຫຸ້ນສາມັນປະຈຳປີ 2027", "en": "2027 Annual General Meeting", "zh": "2027年年度股东大会" } }
+  ]
+}

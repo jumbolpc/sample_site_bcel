@@ -1,0 +1,114 @@
+.footer {
+  margin-top: auto;
+  background: var(--surface-inverse);
+  color: var(--white);
+}
+
+.grid {
+  padding: var(--space-16) 0 var(--space-10);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-10);
+}
+
+@media (min-width: 640px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  }
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.logo {
+  height: 2.5rem;
+  width: auto;
+  align-self: flex-start; /* .brand is a column flex; default stretch ignores the
+    image's intrinsic ratio and forces width to 100%, distorting the logo */
+}
+
+.tagline {
+  font-family: var(--font-en);
+  font-size: var(--text-body-sm);
+  color: var(--navy-100);
+  line-height: var(--leading-normal);
+  max-width: 22rem;
+}
+
+.heading {
+  font-family: var(--font-en);
+  font-size: var(--text-body-sm);
+  font-weight: var(--weight-bold);
+  color: var(--white);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: var(--space-4);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.link {
+  font-family: var(--font-en);
+  font-size: var(--text-body-sm);
+  color: var(--navy-100);
+}
+
+.link:hover {
+  color: var(--white);
+}
+
+.social {
+  display: flex;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.socialIcon {
+  width: var(--icon-lg);
+  height: var(--icon-lg);
+  color: var(--navy-100);
+}
+
+.socialIcon:hover {
+  color: var(--white);
+}
+
+.disclaimer {
+  border-top: var(--border-width-hairline) solid var(--navy-600);
+  padding: var(--space-4) 0;
+  font-family: var(--font-en);
+  font-size: var(--text-caption);
+  color: var(--navy-100);
+  line-height: var(--leading-normal);
+}
+
+.bottom {
+  border-top: var(--border-width-hairline) solid var(--navy-600);
+  padding: var(--space-4) 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  font-family: var(--font-en);
+  font-size: var(--text-caption);
+  color: var(--navy-100);
+}
+
+@media (min-width: 640px) {
+  .bottom {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}

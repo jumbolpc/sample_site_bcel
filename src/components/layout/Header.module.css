@@ -1,0 +1,184 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+  background: var(--brand-primary);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  padding: var(--space-3) 0;
+}
+
+.logoLink {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.logo {
+  height: 2.5rem;
+  width: auto;
+}
+
+.desktopNav {
+  display: none;
+  align-items: center;
+  gap: var(--space-6);
+  flex: 1;
+}
+
+.navLink {
+  font-family: var(--font-en);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-body);
+  color: var(--white);
+  opacity: 0.85;
+  padding: var(--space-2) 0;
+  border-bottom: var(--border-width-active) solid transparent;
+}
+
+.navLink:hover {
+  opacity: 1;
+  color: var(--white);
+}
+
+.navLinkActive {
+  opacity: 1;
+  border-bottom-color: var(--gold-400);
+}
+
+.chrome {
+  display: none;
+  align-items: center;
+  gap: var(--space-3);
+  margin-left: auto;
+}
+
+.chromeWrap {
+  position: relative;
+}
+
+.chromeMenu {
+  position: absolute;
+  top: calc(100% + var(--space-2));
+  right: 0;
+  min-width: 8rem;
+  background: var(--surface-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  border: var(--border-width-hairline) solid var(--border-default);
+  padding: var(--space-2);
+  z-index: var(--z-header);
+}
+
+.chromeMenuItem {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-en);
+  font-size: var(--text-body-sm);
+  color: var(--text-primary);
+}
+
+.chromeMenuItem:hover {
+  background: var(--surface-sunken);
+}
+
+.chromeMenuItem[aria-selected='true'] {
+  color: var(--text-link);
+  font-weight: var(--weight-bold);
+}
+
+.chromeButton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  height: var(--control-height-sm);
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-md);
+  color: var(--white);
+  font-family: var(--font-en);
+  font-size: var(--text-body-sm);
+  font-weight: var(--weight-bold);
+}
+
+.chromeButton:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.chromeIcon {
+  width: var(--icon-lg);
+  height: var(--icon-lg);
+}
+
+.hamburger {
+  margin-left: auto;
+  color: var(--white);
+}
+
+.hamburgerIcon {
+  width: var(--icon-2xl);
+  height: var(--icon-2xl);
+}
+
+@media (min-width: 1024px) {
+  .desktopNav {
+    display: flex;
+  }
+
+  .chrome {
+    display: flex;
+    margin-left: 0;
+  }
+
+  .hamburger {
+    display: none;
+  }
+}
+
+.drawer {
+  position: fixed;
+  inset: 0;
+  background: var(--brand-primary);
+  z-index: var(--z-dialog);
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-4);
+}
+
+.drawerTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-8);
+}
+
+.drawerNav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.drawerLink {
+  font-family: var(--font-en);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-h2);
+  color: var(--white);
+  opacity: 0.85;
+}
+
+.drawerLinkActive {
+  opacity: 1;
+}
+
+.drawerChrome {
+  margin-top: auto;
+  display: flex;
+  gap: var(--space-3);
+  padding-top: var(--space-6);
+}

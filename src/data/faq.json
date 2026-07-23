@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "q": {
+      "lo": "ຂ້ອຍສາມາດເປີດບັນຊີໃໝ່ໄດ້ແນວໃດ?",
+      "en": "How do I open a new account?",
+      "zh": "如何开立新账户?"
+    },
+    "a": {
+      "lo": "ທ່ານສາມາດເປີດບັນຊີໄດ້ 2 ວິທີ: ຜ່ານແອັບ BCEL One ດ້ວຍ eKYC (ໃຊ້ເວລາປະມານ 10 ນາທີ) ຫຼື ໄປທີ່ສາຂາໃດກໍໄດ້ພ້ອມບັດປະຈຳຕົວ.",
+      "en": "You can open an account two ways: through the BCEL One app using eKYC (about 10 minutes), or by visiting any branch with a valid ID.",
+      "zh": "您可以通过BCEL One应用使用eKYC开户(约需10分钟),或携带身份证前往任意网点办理。"
+    }
+  },
+  {
+    "id": 2,
+    "q": {
+      "lo": "ຖ້າບັດເດບິດເສຍ ຫຼື ຫາຍ ຕ້ອງເຮັດແນວໃດ?",
+      "en": "What should I do if my debit card is lost or damaged?",
+      "zh": "借记卡遗失或损坏该怎么办?"
+    },
+    "a": {
+      "lo": "ໃຫ້ອາຍັດບັດທັນທີຜ່ານແອັບ BCEL One ຫຼືໂທຫາ Call Center ຈາກນັ້ນໄປອອກບັດໃໝ່ໄດ້ທີ່ສາຂາໃດກໍໄດ້.",
+      "en": "Freeze the card immediately in the BCEL One app or call our Call Center, then visit any branch to request a replacement.",
+      "zh": "请立即通过BCEL One应用挂失,或致电客服中心,随后可到任意网点补办新卡。"
+    }
+  },
+  {
+    "id": 3,
+    "q": {
+      "lo": "ອັດຕາດອກເບ້ຍເງິນຝາກປະຈຳຄິດໄລ່ແນວໃດ?",
+      "en": "How is the fixed-deposit interest rate calculated?",
+      "zh": "定期存款利率如何计算?"
+    },
+    "a": {
+      "lo": "ອັດຕາດອກເບ້ຍຂຶ້ນກັບໄລຍະເວລາຝາກ ແລະ ສະກຸນເງິນ ທ່ານສາມາດໃຊ້ຕົວຄິດໄລ່ດອກເບ້ຍໃນໜ້າການລົງທຶນເພື່ອປະເມີນຜົນຕອບແທນເບື້ອງຕົ້ນ.",
+      "en": "The rate depends on the deposit term and currency. Use the interest calculator on the Investment page for an initial estimate.",
+      "zh": "利率取决于存款期限与币种,您可以使用投资页面的利率计算器进行初步估算。"
+    }
+  },
+  {
+    "id": 4,
+    "q": {
+      "lo": "ສາຂາເປີດ-ປິດເວລາໃດ?",
+      "en": "What are the branch operating hours?",
+      "zh": "网点营业时间是几点?"
+    },
+    "a": {
+      "lo": "ສາຂາສ່ວນຫຼາຍເປີດບໍລິການ 08:00-16:00 ວັນຈັນ-ວັນສຸກ (ຍົກເວັ້ນວັນພັກລັດຖະການ) ຕູ້ ATM ໃຫ້ບໍລິການ 24 ຊົ່ວໂມງ.",
+      "en": "Most branches are open 08:00–16:00, Monday to Friday (excluding public holidays). ATMs are available 24/7.",
+      "zh": "大多数网点营业时间为周一至周五08:00-16:00(公共假期除外),ATM全天24小时开放。"
+    }
+  },
+  {
+    "id": 5,
+    "q": {
+      "lo": "ຂ້ອຍສາມາດໂອນເງິນໄປຕ່າງປະເທດໄດ້ບໍ?",
+      "en": "Can I send money internationally?",
+      "zh": "可以办理国际汇款吗?"
+    },
+    "a": {
+      "lo": "ໄດ້, BCEL ໃຫ້ບໍລິການໂອນເງິນຕ່າງປະເທດຜ່ານເຄືອຂ່າຍທະນາຄານຄູ່ຄ້າກວ່າ 60 ປະເທດ ສາມາດເລີ່ມທຸລະກຳໄດ້ທີ່ສາຂາ.",
+      "en": "Yes, BCEL offers international transfers through a correspondent bank network in 60+ countries. Transactions can be initiated at any branch.",
+      "zh": "可以,BCEL通过覆盖60多个国家的代理行网络提供国际汇款服务,您可在任意网点办理。"
+    }
+  },
+  {
+    "id": 6,
+    "q": {
+      "lo": "ຍື່ນຄຳຮ້ອງສິນເຊື່ອທຸລະກິດ SME ຕ້ອງໃຊ້ເອກະສານຫຍັງແດ່?",
+      "en": "What documents are needed to apply for an SME business loan?",
+      "zh": "申请中小企业贷款需要哪些材料?"
+    },
+    "a": {
+      "lo": "ໂດຍທົ່ວໄປຕ້ອງມີໃບທະບຽນວິສາຫະກິດ, ງົບການເງິນ 2 ປີຫຼ້າສຸດ ແລະ ແຜນທຸລະກິດ ທີ່ປຶກສາທຸລະກິດຂອງ BCEL ຈະໃຫ້ຄຳແນະນຳລາຍລະອຽດຕາມປະເພດທຸລະກິດ.",
+      "en": "Typically a business registration certificate, the last 2 years of financial statements, and a business plan. BCEL's business advisors will guide you based on your business type.",
+      "zh": "通常需要企业注册证、近两年财务报表及商业计划书,BCEL业务顾问会根据您的行业类型提供详细指导。"
+    }
+  },
+  {
+    "id": 7,
+    "q": {
+      "lo": "ຕິດຕໍ່ Call Center ໄດ້ຊ່ອງທາງໃດແດ່?",
+      "en": "How can I reach the Call Center?",
+      "zh": "如何联系客服中心?"
+    },
+    "a": {
+      "lo": "ໂທຫາ Call Center ໄດ້ຕະຫຼອດ 24 ຊົ່ວໂມງ ຫຼືສົ່ງຂໍ້ຄວາມຜ່ານແບບຟອມຕິດຕໍ່ໃນໜ້ານີ້ ພວກເຮົາຈະຕອບກັບພາຍໃນ 1-2 ວັນລັດຖະການ.",
+      "en": "Call our 24-hour Call Center anytime, or send a message through the contact form on this page — we'll reply within 1–2 business days.",
+      "zh": "您可以随时拨打24小时客服热线,或通过本页面的联系表单留言,我们将在1-2个工作日内回复。"
+    }
+  }
+]

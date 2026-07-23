@@ -1,0 +1,277 @@
+.tabsWrap {
+  margin-bottom: var(--space-8);
+}
+
+.sectionBlock {
+  margin-bottom: var(--space-16);
+}
+
+.sectionBlock:last-child {
+  margin-bottom: 0;
+}
+
+.sectionHead {
+  margin-bottom: var(--space-6);
+}
+
+.sectionTitle {
+  font-family: var(--font-en);
+  font-size: var(--text-h2);
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.sectionSubtitle {
+  margin-top: var(--space-2);
+  font-family: var(--font-en);
+  font-size: var(--text-body);
+  color: var(--text-secondary);
+}
+
+/* Product grid */
+.productGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 640px) {
+  .productGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .productGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.productCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.productIcon {
+  width: var(--icon-2xl);
+  height: var(--icon-2xl);
+  color: var(--brand-primary);
+}
+
+.productName {
+  font-family: var(--font-en);
+  font-size: var(--text-h3);
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.productDesc {
+  font-family: var(--font-en);
+  font-size: var(--text-body-sm);
+  color: var(--text-secondary);
+  line-height: var(--leading-normal);
+}
+
+/* Stock card */
+.stockCard {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.stockCode {
+  font-family: var(--font-en);
+  font-size: var(--text-display);
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.stockExchange {
+  font-family: var(--font-en);
+  font-size: var(--text-body-sm);
+  color: var(--text-muted);
+}
+
+.stockMetric {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.stockMetricLabel {
+  font-family: var(--font-en);
+  font-size: var(--text-body-sm);
+  color: var(--text-secondary);
+}
+
+.stockMetricValue {
+  font-family: var(--font-en);
+  font-size: var(--text-h3);
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.stockChangePositive {
+  color: var(--success-600);
+}
+
+.stockChangeNegative {
+  color: var(--error-600);
+}
+
+.stockAsOf {
+  font-family: var(--font-en);
+  font-size: var(--text-caption);
+  color: var(--text-muted);
+}
+
+/* KPI cards */
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+  margin-bottom: var(--space-8);
+}
+
+@media (min-width: 1024px) {
+  .kpiGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.kpiCard {
+  text-align: center;
+}
+
+.kpiLabel {
+  font-family: var(--font-en);
+  font-size: var(--text-body-sm);
+  color: var(--text-secondary);
+}
+
+.kpiValue {
+  margin-top: var(--space-2);
+  font-family: var(--font-en);
+  font-size: var(--text-h2);
+  font-weight: var(--weight-bold);
+  color: var(--text-link);
+}
+
+/* Shareholders */
+.shareholderList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.shareholderRow {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.shareholderTop {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-en);
+  font-size: var(--text-body-sm);
+}
+
+.shareholderName {
+  color: var(--text-primary);
+  font-weight: var(--weight-bold);
+}
+
+.shareholderPercent {
+  color: var(--text-link);
+  font-weight: var(--weight-bold);
+}
+
+.barTrack {
+  height: var(--space-3);
+  border-radius: var(--radius-pill);
+  background: var(--surface-sunken);
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: var(--brand-primary);
+}
+
+/* Reports */
+.reportList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.reportRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.reportInfo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.reportTitle {
+  font-family: var(--font-en);
+  font-size: var(--text-body);
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.reportMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.reportDate {
+  font-family: var(--font-en);
+  font-size: var(--text-caption);
+  color: var(--text-muted);
+}
+
+/* Calendar */
+.calendarList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.calendarRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.calendarIcon {
+  width: var(--icon-xl);
+  height: var(--icon-xl);
+  color: var(--brand-primary);
+  flex-shrink: 0;
+}
+
+.calendarDate {
+  font-family: var(--font-en);
+  font-size: var(--text-body-sm);
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+  min-width: 9rem;
+}
+
+.calendarTitle {
+  font-family: var(--font-en);
+  font-size: var(--text-body-sm);
+  color: var(--text-secondary);
+}
